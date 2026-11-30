@@ -1,5 +1,6 @@
 @charset "UTF-8";
 
+
 /* 共通項 */
 body h1,
 h2,
@@ -135,8 +136,8 @@ header {
 }
 
 header ul {
-  height: 8vh;
-  line-height: 8vh;
+  height: 6vh;
+  line-height: 6vh;
   display: flex;
   justify-content: flex-end;
   background-color: #2e5aa7;
