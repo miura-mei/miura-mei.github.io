@@ -370,8 +370,6 @@ main .works h4 {
 main .works .title {
   text-align: center;
   margin-bottom: 2%;
-  width: 50%;
-  margin-left: 15%;
 }
 
 main .works .title p {
@@ -393,13 +391,9 @@ main .works .explanation {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 70%;
+  max-width: 1260px;
+  gap: 50px;
   margin: 0 auto 4%;
-}
-
-main .works .explanation .mockup {
-  width: 50%;
-  margin-right: 15%;
 }
 
 main .works .explanation .mockup img {
