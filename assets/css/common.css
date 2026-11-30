@@ -471,6 +471,10 @@ main .works ul li video {
   box-shadow: 2px 2px 4px #9ca08d;
 }
 
+main .works .sns_wrap {
+  background-color: #fff;
+}
+
 main .works .cam ul li img {
   width: 100%;
   height: auto;
@@ -481,7 +485,7 @@ main .works .lp li {
   width: calc(80% / 3);
 }
 
-main .works .cam::after {
+main .works .pgm::after {
   content: "";
   position: absolute;
   bottom: auto;
@@ -495,6 +499,21 @@ main .works .cam::after {
   z-index: 100;
   pointer-events: none;
 }
+
+/* main .works .cam::after {
+  content: "";
+  position: absolute;
+  bottom: auto;
+  left: 0;
+  width: 100vw;
+  height: 130px;
+  background-image: url('../images/kirikae2.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  z-index: 100;
+  pointer-events: none;
+} */
 
 main .works .brand li img {
   height: auto;
@@ -790,7 +809,7 @@ footer .copy small{
     padding-bottom: 5%;
   }
 
-  main .works .cam::after  {
+  main .works .pgm::after  {
     background-image: url(../images/kirikaesp2.png);
     height: 100px;
   }
