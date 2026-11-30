@@ -424,7 +424,7 @@ main .works ul {
   justify-content: center;
   align-items: center;
   gap: 20px;
-  padding-bottom: 3%;
+  padding-bottom: 10%;
 }
 
 main .works ul:nth-of-type(3) {
@@ -526,7 +526,6 @@ main .works ul li .mock {
 
 main .works .fd {
   background-color: #fff;
-  padding-top: 13%;
 }
 
 /* main .works .fd::after {
@@ -542,10 +541,6 @@ main .works .fd {
   z-index: 100;
   pointer-events: none;
 } */
-
-main .works .video {
-  padding-top: 13%;
-}
 
 main .works .video ul {
   padding-bottom: 0%;
@@ -567,7 +562,6 @@ main .works .video ul {
 
 main .works .site {
   background-color: #fff;
-    padding-top: 13%;
 }
 
 main .works .site .ec {
