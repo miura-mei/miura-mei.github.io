@@ -338,9 +338,8 @@ main .skill .box p {
 main .works {
   position: relative;
   width: 100%;
-  /* margin-bottom: 5%; */
   background-color: #f8f8f4;
-  padding-top: 10%;
+  padding-top: 80px;
   text-align: center;
 }
 
@@ -424,7 +423,7 @@ main .works ul {
   justify-content: center;
   align-items: center;
   gap: 20px;
-  padding-bottom: 10%;
+  padding-bottom: 80px;
 }
 
 main .works ul:nth-of-type(3) {
@@ -473,6 +472,7 @@ main .works ul li video {
 
 main .works .sns_wrap {
   background-color: #fff;
+  padding-top: 80px;
 }
 
 main .works .cam ul li img {
@@ -524,10 +524,6 @@ main .works ul li .mock {
   aspect-ratio: auto; 
 }
 
-main .works .fd {
-  background-color: #fff;
-}
-
 /* main .works .fd::after {
   content: "";
   position: absolute;
@@ -542,9 +538,6 @@ main .works .fd {
   pointer-events: none;
 } */
 
-main .works .video ul {
-  padding-bottom: 0%;
-}
 
 /* main .works .video::after {
   content: "";
@@ -562,6 +555,7 @@ main .works .video ul {
 
 main .works .site {
   background-color: #fff;
+  padding-top: 80px;
 }
 
 main .works .site .ec {
