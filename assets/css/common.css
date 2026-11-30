@@ -477,6 +477,10 @@ main .works .cam ul li img {
   object-fit: contain; /* 情報を切らない */
 }
 
+main .works .lp li {
+  width: calc(80% / 3);
+}
+
 main .works .cam::after {
   content: "";
   position: absolute;
