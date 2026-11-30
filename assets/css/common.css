@@ -146,7 +146,6 @@ header ul {
 
 header ul li {
   margin-right: 5%;
-  color: #fff;
 }
 
 header ul li a {
@@ -155,7 +154,7 @@ header ul li a {
   font-family: "Ubuntu", sans-serif;
   font-weight: 400;
   font-style: normal;
-  color: #1c1c1c;
+  color: #fff;
 }
 
 header ul li a:hover{
