@@ -276,7 +276,7 @@ main .skill {
   position: relative;
 }
 
-main .section-wrapper::after {
+/* main .section-wrapper::after {
   content: "";
   position: absolute;
   bottom: -120px;
@@ -289,7 +289,7 @@ main .section-wrapper::after {
   background-size: cover;
   z-index: 100;
   pointer-events: none;
-}
+} */
 
 main .skill h3 {
   text-align: center;
@@ -485,7 +485,7 @@ main .works .lp li {
   width: calc(80% / 3);
 }
 
-main .works .pgm::after {
+/* main .works .pgm::after {
   content: "";
   position: absolute;
   bottom: auto;
@@ -498,7 +498,7 @@ main .works .pgm::after {
   background-size: cover;
   z-index: 100;
   pointer-events: none;
-}
+} */
 
 /* main .works .cam::after {
   content: "";
@@ -529,7 +529,7 @@ main .works .fd {
   padding-top: 13%;
 }
 
-main .works .fd::after {
+/* main .works .fd::after {
   content: "";
   position: absolute;
   width: 100vw;
@@ -541,7 +541,7 @@ main .works .fd::after {
   background-size: cover;
   z-index: 100;
   pointer-events: none;
-}
+} */
 
 main .works .video {
   padding-top: 13%;
@@ -551,7 +551,7 @@ main .works .video ul {
   padding-bottom: 0%;
 }
 
-main .works .video::after {
+/* main .works .video::after {
   content: "";
   position: absolute;
   left: 0;
@@ -563,7 +563,7 @@ main .works .video::after {
   background-size: cover;
   z-index: 100;
   pointer-events: none;
-}
+} */
 
 main .works .site {
   background-color: #fff;
@@ -736,9 +736,9 @@ footer .copy small{
     width: 80%;
   }
 
-  main .section-wrapper::after {
+  /* main .section-wrapper::after {
     background-image: url(../images/kirikaesp.png);
-  }
+  } */
 
   /* スキル */
 
@@ -809,7 +809,7 @@ footer .copy small{
     padding-bottom: 5%;
   }
 
-  main .works .pgm::after  {
+  /* main .works .pgm::after  {
     background-image: url(../images/kirikaesp2.png);
     height: 100px;
   }
@@ -822,7 +822,7 @@ footer .copy small{
   main .works .video::after {
     background-image: url(../images/kirikaesp2.png);
     height: 100px; 
-  }
+  } */
 
   main .works ul {
     gap: 0;
