@@ -362,7 +362,7 @@ main .works h3::after {
   margin-top: 8px;
 }
 
-main .works .sns {
+main .works .sns, main .works .pgm {
   text-align: center;
   padding-bottom: 3%;
 }
@@ -750,11 +750,11 @@ footer .copy small{
     margin-top: 5%;
   }
 
-  main .works .sns {
+  main .works .sns, main .works .pgm {
     padding-bottom: 10%;
   }
 
-  main .works .sns p {
+  main .works .sns p, main .works .pgm p {
     font-size: 0.75rem;
   }
 
