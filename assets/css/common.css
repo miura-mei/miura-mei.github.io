@@ -1,5 +1,6 @@
 @charset "UTF-8";
 
+
 /* 共通項 */
 body h1,
 h2,
@@ -477,10 +478,6 @@ main .works .cam ul li img {
 
 main .works .brand li img {
   height: auto;
-}
-
-main .works .sns {
-  background-color: #fff;
 }
 
 /*---------- EC 自主制作 ----------*/
