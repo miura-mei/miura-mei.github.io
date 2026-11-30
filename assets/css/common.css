@@ -141,6 +141,7 @@ header ul {
   display: flex;
   justify-content: flex-end;
   background-color: #2e5aa7;
+  opacity: 0.5;
 }
 
 header ul li {
