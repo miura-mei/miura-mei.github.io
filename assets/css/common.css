@@ -376,7 +376,6 @@ main .works .explanation {
   justify-content: center;
   align-items: center;
   max-width: 70%;
-  gap: 50px;
   margin: 0 auto 4%;
 }
 
@@ -405,7 +404,7 @@ main .works .explanation .mockup img {
 }
 
 main .works .sns .explanation .mockup img {
-  width: 60%;
+  width: 50%;
 }
 
 main .works .explanation .mockup video {
