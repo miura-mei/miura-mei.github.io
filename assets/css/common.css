@@ -356,15 +356,16 @@ main .works .tool {
 }
 
 main .works h4 {
-  width: 60%;
+  display: inline-block;
   font-size: 1.2rem;
-  font-weight: 800;
+  font-weight: 600;
   text-align: center;
   margin: 2% auto 3%;
   color: #fff;
   background-color: #ec061d;
   border-radius: 50px;
-  padding: 0.5rem;  
+  padding: 0.5em 1.5em;
+  letter-spacing: 0.1em;
 }
 
 /*---------------- ここまでworks 共通 ----------------*/
