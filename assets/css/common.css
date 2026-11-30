@@ -395,6 +395,10 @@ main .works .explanation .mockup img {
   width: 60%;
 }
 
+main .works .pgm .explanation .mockup img {
+  width: 100%;
+}
+
 main .works .explanation .mockup video {
   width: 60%;
 }
@@ -554,7 +558,7 @@ main .works ul li .mock {
 } */
 
 main .works .site {
-  background-color: #fff;
+  background-color: #b7bd99;
   padding-top: 80px;
 }
 
