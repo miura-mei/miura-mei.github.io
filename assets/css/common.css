@@ -141,7 +141,6 @@ header ul {
   display: flex;
   justify-content: flex-end;
   background-color: #2e5aa7;
-  opacity: 0.5;
 }
 
 header ul li {
@@ -373,9 +372,9 @@ main .works h4 {
 /*---------------- 説明部分 ----------------*/
 
 main .works .explanation {
-  display: flex;
+  /* display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: center; */
   max-width: 70%;
   margin: 0 auto 4%;
 }
