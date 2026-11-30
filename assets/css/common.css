@@ -140,6 +140,7 @@ header ul {
   line-height: 8vh;
   display: flex;
   justify-content: flex-end;
+  background-color: #2e5aa7;
 }
 
 header ul li {
