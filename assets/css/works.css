@@ -117,7 +117,7 @@
 
 /*---------- pgm ----------*/
 
-.works .lp {
+.works ul {
   max-width: 90%;
   margin: 0 auto;
 }
@@ -132,8 +132,19 @@
   margin: 0 auto;
 }
 
+.works .sns ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 70%;
+    margin: 0 auto;
+}
+
 .works .sns ul li {
-  width: calc(70% / 4);
+    width: calc((100% - 60px) / 4);
+    margin-bottom: 1%;
 }
 
 
