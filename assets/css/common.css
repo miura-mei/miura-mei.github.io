@@ -306,9 +306,10 @@ main .skill .box p {
 
 /* ここまでスキル */
 
-/*---------------- ここからworks 共通 ----------------*/
 
-main .works {
+/* ここからworks */
+
+main .works_list {
   position: relative;
   width: 100%;
   background-color: #f8f8f4;
@@ -316,134 +317,20 @@ main .works {
   text-align: center;
 }
 
-main .works .box {
-  padding-top: 80px;
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
 }
 
-
-
-
-
-/*---------------- ここまでworks 共通 ----------------*/
-
-/*---------------- 説明部分 ----------------*/
-
-main .works .explanation {
-  max-width: 70%;
-  margin: 0 auto 4%;
-  text-align: center;
+.category-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+    background: #eee;
+    text-decoration: none;
 }
-
-main .works .explanation p {
-  font-size: 1rem;
-  padding-inline: 1em;
-  color: #949c6b;
-} 
-
-main .works .explanation .text {
-  letter-spacing: 0.03em;
-  font-size: 1rem;
-} 
-
-main .works .mockup {
-  flex: 1;
-}
-
-/*---------------- 説明部分 ----------------*/
-
-/*---------------- 作品リスト ----------------*/
-
-main .works ul {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-}
-
-main .works ul li {
-  text-align: center;
-  width: calc(90% / 4);
-  margin-bottom: 1%;
-}
-
-main .works ul li span {
-  display: inline-block;
-  color: #191919;
-  font-size: 1rem;
-}
-
-main .works .inner li span:first-of-type {
-  margin-bottom: 10%;
-}
-
-main .works ul li img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform .4s ease;
-  box-shadow: 2px 2px 4px #9ca08d;
-}
-
-main .works ul li .mock {
-  box-shadow: none;
-  aspect-ratio: auto; 
-}
-
-/*---------- pgm ----------*/
-
-main .works .lp li {
-  width: calc(80% / 3);
-}
-
-/*---------- sns ----------*/
-
-main .works ul li video {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  transition: transform .4s ease;
-  box-shadow: 2px 2px 4px #9ca08d;
-}
-
-main .works .cam ul li img {
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-main .works .brand li img {
-  height: auto;
-}
-
-/*---------- EC 自主制作 ----------*/
-
-main .works .site .ec {
-  margin-top: 3%;
-}
-
-main .works .personal li {
-  width: calc(80% / 2);
-}
-
-main .works .personal img {
-  width: 100%;
-  height: auto;
-  object-fit: contain; /* 情報を切らない */
-  box-shadow: none;
-}
-
-main .works ul li img:hover {
-  opacity: 0.8;
-  filter: brightness(100%);
-  transform: scale(1.05);
-}
-
-/*---------------- 作品リスト ----------------*/
-
-
 /* ここまでworks */
 
 /* ここからfooter */
@@ -607,71 +494,5 @@ footer .copy small{
   }
 
 
-  /* ワークス */
-
-  main .works {
-    padding-top: 30%;
-  }
-
-  main .works .tool {
-    padding-bottom: 10%;
-  }
-
-  main .works .sns p, main .works .pgm p {
-    font-size: 0.75rem;
-  }
-
-  main .works .explanation {
-    display: block;
-    width: auto;
-    margin-bottom: 6%;
-    margin-left: 0;
-  }
-
-  main .works .explanation p {
-    font-size: 0.85rem;
-    padding-bottom: 8%
-  }
-
-  main .works ul {
-    gap: 0;
-    padding-bottom: 0;
-  }
-
-  main .works ul li {
-    width: calc(90% / 2);
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 5%;
-  }
-
-  main .works ul li img {
-    transition: none;
-  }
-
-  main .works ul li img:hover {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  main .works .fd {
-    padding-top: 35%;
-  }
-
-  main .works .video {
-    padding-top: 35%;
-  }
-
-  main .works .site {
-    padding-top: 35%;    
-  }
-
-  main .works .brand li {
-    aspect-ratio: 0;
-  }
-  
-  main .works .personal li {
-    width: auto;
-}
 
 }
