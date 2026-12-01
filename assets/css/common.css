@@ -1,179 +1,333 @@
 @charset "UTF-8";
 
 
-/*---------------- ここからworks 共通 ----------------*/
+/* 共通項 */
+body h1,
+h2,
+h3,
+h4,
+ul,
+p,
+dl,
+dd,
+dt {
+  margin: 0;
+  list-style: none;
+  padding: 0;
+}
 
-.works {
+body {
+  margin: 0;
+  color: #1c1c1c;
+  line-height: 1.8;
+  background-color: #ffffff;
+  font-family: 'Ubuntu', 'Noto Sans JP', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+body a {
+  text-decoration: none;
+  color: #1c1c1c;
+}
+
+img {
+  vertical-align: bottom;
+}
+
+.inner {
+  width: 85%;
+  margin: 0 auto;
+}
+
+.inner h2 {
+  font-size: 3rem;
+  width: 20%;
+  text-align: center;
+  margin-bottom: 4%;
+  margin-left: 10%;
+  padding-right: 2%;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  color: #5c5e53;
+}
+
+
+.pc {
+  display: block;
+}
+
+.sp {
+  display: none;
+}
+
+/* ----- ここからフェードイン ----- */
+
+.animation {
+  opacity: 0;
+  transition: opacity 1s, transform 2s;
+  transform: translateY(40px);
+}
+
+.animation_2 {
+  opacity: 0;
+  transition: opacity 1s, transform 2s;
+  transform: translateY(50px);
+}
+
+.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.animation-left {
+  opacity: 0;
+  transition: opacity 2s, transform 3s;
+  transform: translate(100px, 0);
+}
+
+.animation-left2 {
+  opacity: 0;
+  transition: opacity 2s, transform 3s;
+  transform: translate(100px, 0);
+}
+
+.active-left {
+  opacity: 1;
+  /* 表示させる */
+  transform: translate(0, 0);
+  /* 位置を最初の位置に戻す */
+}
+
+.animation-right {
+  opacity: 0;
+  transition: opacity 2s, transform 3s;
+  transform: translate(-100px, 0);
+}
+
+.animation-right2 {
+  opacity: 0;
+  transition: opacity 2s, transform 3s;
+  transform: translate(-100px, 0);
+}
+
+.active-right {
+  opacity: 1;
+  /* 表示させる */
+  transform: translate(0, 0);
+  /* 位置を最初の位置に戻す */
+}
+
+
+/* ----- ここまでフェードイン ----- */
+
+
+/* ここからヘッダー */
+
+header {
+  position: fixed;
+  z-index: 999;
+  width: 100%;
+  top: 0;
+  right: 0;
+  text-align: center;
+}
+
+header ul {
+  height: 6vh;
+  line-height: 6vh;
+  display: flex;
+  justify-content: flex-end;
+  background-color: #2e5aa7;
+}
+
+header ul li {
+  margin-right: 5%;
+}
+
+header ul li a {
+  letter-spacing: 0.05em;
+  font-size: 1.125rem;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #fff;
+}
+
+header ul li a:hover{
+  text-decoration: underline;
+}
+
+header ul li:first-of-type {
+  margin-bottom: 10%;
+}
+
+/* ここまでヘッダー */
+
+/* ここからファーストビュー */
+
+.fv {
   position: relative;
   width: 100%;
-  background-color: #f8f8f4;
-  padding-top: 60px;
-  text-align: center;
+  height: 100vh;
+  z-index: 100;
+  background-image: url(../images/fv3.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-bottom: 10%;
 }
 
-.works .box {
-  padding-top: 80px;
+.fv .photo_fv {
+  width: 50%;
+  margin-right: auto;
+  margin-left: auto;
 }
 
-.works h1 {
-  display: inline-block;
-  font-size: 2.5rem;
-  font-weight: 500;
-  text-align: center;
-  margin-bottom: 1rem;
+.fv .photo_fv img {
+  width: 100%;
 }
 
-.works h1::after {
-  content: "";
-  display: block;
-  margin: 0 auto;
-  width: 80%;
-  height: 1px;
-  background: #000;
-  margin-top: 8px;
-}
-
-.works .tool {
-  text-align: center;
-  margin-bottom: 1.5rem;
-}
-
-.works h2 {
-  width: auto;
-  display: inline-block;
-  font-size: 1.2rem;
-  font-weight: 600;
-  text-align: center;
-  margin: 0 auto 1.5rem;
+.fv h1 {
+  position: absolute;
+  height: 14vh;
+  text-align: right;
+  top: 23%;
+  left: 8%;
+  font-size: 11rem;
+  letter-spacing: 0.02em;
+  padding-top: 1%;
+  padding-right: 3%;
   color: #fff;
-  background-color: #ec061d;
-  border-radius: 50px;
-  padding: 0.5em 1.5em;
-  letter-spacing: 0.1em;
+  font-family: "Dancing Script", cursive;
+  font-weight: 400;
+  font-style: normal;
 }
 
-/*---------------- ここまでworks 共通 ----------------*/
-
-/*---------------- 説明部分 ----------------*/
-
-.works .explanation {
-  max-width: 70%;
-  margin: 0 auto 4%;
-  text-align: center;
+.fv .name {
+  position: absolute;
+  /* width: 80%; */
+  font-size: 5rem;
+  top: 52%;
+  left: 8%;
+  text-align: right;
+  padding-top: .5%;
+  padding-right: 3%;
+  color: #fff;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
-.works .explanation p {
-  font-size: 1rem;
-  padding-inline: 1em;
-  color: #949c6b;
-} 
+/* ここまでファーストビュー */
 
-.works .explanation .text {
-  letter-spacing: 0.03em;
-  font-size: 1rem;
-} 
+/* ここからabout */
 
-/*---------------- 説明部分 ----------------*/
-
-/*---------------- 作品リスト ----------------*/
-
-.works ul {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-}
-
-.works ul li {
-  text-align: center;
-  width: calc(90% / 4);
-  margin-bottom: 1%;
-}
-
-.works ul li span {
-  display: inline-block;
-  color: #191919;
-  font-size: 1rem;
-}
-
-.works ul li img {
-  display: block;
+.about {
+  position: relative;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform .4s ease;
-  box-shadow: 2px 2px 4px #9ca08d;
 }
 
-.works ul li .mock {
-  box-shadow: none;
-  aspect-ratio: auto; 
+.about .profile {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5%;
 }
 
-/*---------- pgm ----------*/
+.about .profile .guide {
+  width: 50%;
+}
 
-.works .lp {
-  max-width: 90%;
+.about .profile .name {
+  font-size: 1.4rem;
+  margin-bottom: 1em;
+  font-weight: 500;
+}
+
+.about .profile .text {
+  margin-bottom: 1em;
+}
+
+.about .profile .photo {
+  width: 50%;
+  text-align: center;
+}
+
+.about .profile .photo img {
+  width: 70%;
+}
+
+/* ここまでabout */
+
+/* ここからスキル */
+
+.section-wrapper {
+  position: relative;
+  padding-bottom: 5%;
+}
+
+.skill {
+  width: 70%;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  position: relative;
+}
+
+.skill .box {
+  padding-bottom: 1%;
+  background-color: #f8f8f4;
+  margin-right: 1%;
+  box-shadow: 2px 2px 4px #dadada;
+  border-radius:6px;
+}
+
+.skill .box:first-of-type {
+margin-left: 1%;
+}
+
+.skill .box .illust {
+  margin-bottom: 8%;
+  text-align: center;
+}
+
+.skill .box .illust img{
+  width: 40%;
+  height: auto;
+}
+
+.skill .box p {
+  font-size: 0.7rem;
+  width: 80%;
   margin: 0 auto;
 }
 
-.works .lp ul li {
-  width: calc(80% / 3);
-}
-
-/*---------- sns ----------*/
-
-.works .sns .inner {
-  width: 75%;
-}
+/* ここまでスキル */
 
 
-.works ul li video {
-  display: block;
+/* ここからworks */
+
+.works_list {
+  position: relative;
   width: 100%;
-  height: 100%;
-  object-fit: contain;
-  transition: transform .4s ease;
-  box-shadow: 2px 2px 4px #9ca08d;
+  padding-top: 80px;
+  text-align: center;
 }
 
-.works .cam ul li img {
-  width: 100%;
-  height: auto;
-  object-fit: contain;
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
 }
 
-.works .brand li img {
-  height: auto;
+.category-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+    background: #eee;
+    text-decoration: none;
 }
-
-/*---------- EC 自主制作 ----------*/
-
-.works .site .ec {
-  margin-top: 3%;
-}
-
-.works .personal li {
-  width: calc(80% / 2);
-}
-
-.works .personal img {
-  width: 100%;
-  height: auto;
-  object-fit: contain; /* 情報を切らない */
-  box-shadow: none;
-}
-
-.works ul li img:hover {
-  opacity: 0.8;
-  filter: brightness(100%);
-  transform: scale(1.05);
-}
-
-/*---------------- 作品リスト ----------------*/
-
-
 /* ここまでworks */
 
 /* ここからfooter */
@@ -222,83 +376,120 @@ footer .copy small{
 
 @media screen and (max-width:640px) {
 
+  /* -------- 共通項 -------- */
 
-
-  /* ワークス */
-
-  .works {
-    padding-top: 30%;
+  body {
+    font-size: 0.875rem;
   }
 
-  .works h1 {
-    font-size: 1.5rem;
-    margin-top: 5%;
+  img {
+    height: auto;
   }
 
-  .works .tool {
-    padding-bottom: 10%;
+  h2 {
+    margin-bottom: 5%;
+    width: 40%;
+    font-size: 2.5rem;
   }
 
-  .works .sns p, main .works .pgm p {
+  .animation,
+  .animation_2,
+  .animation-left,
+  .animation-left2,
+  .animation-right,
+  .animation-right2 {
+      opacity: 1;
+      /* 表示させる */
+      transform: translate(0, 0);
+      /* 位置を最初の位置に戻す */
+  }
+
+  /* -------- ヘッダー -------- */
+
+  header {
+    width: 100%;
+    background-color: #f3f3f3;
+  }
+
+  header ul {
+    justify-content: space-around;
+  }
+
+  header ul li {
+    width: 20%;
+  }
+
+  header ul li a {
     font-size: 0.75rem;
   }
 
-  .works h2 {
-    width: 50%;
-    padding: 0;
+  /* ファーストビュー */
+
+  .fv {
+    background-image: url(../images/fv2sp.png);
   }
 
-  .works .explanation {
-    display: block;
-    width: auto;
-    margin-bottom: 6%;
-    margin-left: 0;
+  .fv h1 {
+    height: 9vh;
+    top: 45%;
+    font-size: 4.5rem;
   }
 
-  .works .explanation p {
-    font-size: 0.85rem;
-    padding-bottom: 8%
+  .fv .name {
+    top: 58%;
+    font-size: 2.5rem;
   }
 
-  .works ul {
-    gap: 0;
-    padding-bottom: 0;
+  /* アバウト */
+
+  .about .profile {
+    flex-direction: column;
+    margin-top: 10%;
   }
 
-  .works ul li {
-    width: calc(90% / 2);
-    margin-left: auto;
-    margin-right: auto;
+  .about .profile .guide {
+    width: 100%;
     margin-bottom: 5%;
   }
 
-  .works ul li img {
-    transition: none;
+  .about .profile .name{
+    font-size: 1.4rem;
+    text-align: center;
   }
 
-  .works ul li img:hover {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  .works .fd {
-    padding-top: 35%;
-  }
-
-  .works .video {
-    padding-top: 35%;
-  }
-
-  .works .site {
-    padding-top: 35%;    
-  }
-
-  .works .brand li {
-    aspect-ratio: 0;
-  }
   
-  .works .personal li {
-    width: auto;
-}
+  .about .profile .text {
+    font-size: 0.75rem;
+    text-align: center;
+  }
+
+  .about .profile .photo {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10%;
+  }
+
+    .about .profile .photo img {
+    width: 80%;
+  }
+
+  /* スキル */
+
+  .skill {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .skill .box {
+    margin-bottom: 5%;
+    width: 30%;
+  }
+
+  .skill .box:first-of-type {
+    margin-left: -1%;
+  }
+
+
 
 }
