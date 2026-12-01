@@ -36,8 +36,7 @@ img {
 
 .inner {
   width: 85%;
-  margin-right: auto;
-  margin-left: auto;
+  margin: 0 auto;
 }
 
 h2 {
@@ -168,7 +167,7 @@ header ul li:first-of-type {
 
 /* ここからファーストビュー */
 
-main .fv {
+.fv {
   position: relative;
   width: 100%;
   height: 100vh;
@@ -179,17 +178,17 @@ main .fv {
   padding-bottom: 10%;
 }
 
-main .fv .photo_fv {
+.fv .photo_fv {
   width: 50%;
   margin-right: auto;
   margin-left: auto;
 }
 
-main .fv .photo_fv img {
+.fv .photo_fv img {
   width: 100%;
 }
 
-main .fv h1 {
+.fv h1 {
   position: absolute;
   height: 14vh;
   text-align: right;
@@ -205,7 +204,7 @@ main .fv h1 {
   font-style: normal;
 }
 
-main .fv .name {
+.fv .name {
   position: absolute;
   /* width: 80%; */
   font-size: 5rem;
@@ -224,37 +223,37 @@ main .fv .name {
 
 /* ここからabout */
 
-main .about {
+.about {
   position: relative;
   width: 100%;
 }
 
-main .about .profile {
+.about .profile {
   display: flex;
   justify-content: space-between;
   margin-bottom: 5%;
 }
 
-main .about .profile .guide {
+.about .profile .guide {
   width: 50%;
 }
 
-main .about .profile .name {
+.about .profile .name {
   font-size: 1.4rem;
   margin-bottom: 1em;
   font-weight: 500;
 }
 
-main .about .profile .text {
+.about .profile .text {
   margin-bottom: 1em;
 }
 
-main .about .profile .photo {
+.about .profile .photo {
   width: 50%;
   text-align: center;
 }
 
-main .about .profile .photo img {
+.about .profile .photo img {
   width: 70%;
 }
 
@@ -262,13 +261,13 @@ main .about .profile .photo img {
 
 /* ここからスキル */
 
-main .section-wrapper {
+.section-wrapper {
   position: relative;
   width: 100vw;
   padding-bottom: 5%;
 }
 
-main .skill {
+.skill {
   width: 70%;
   display: flex;
   flex-wrap: nowrap;
@@ -276,7 +275,7 @@ main .skill {
   position: relative;
 }
 
-main .skill .box {
+.skill .box {
   padding-bottom: 1%;
   background-color: #f8f8f4;
   margin-right: 1%;
@@ -284,21 +283,21 @@ main .skill .box {
   border-radius:6px;
 }
 
-main .skill .box:first-of-type {
+.skill .box:first-of-type {
 margin-left: 1%;
 }
 
-main .skill .box .illust {
+.skill .box .illust {
   margin-bottom: 8%;
   text-align: center;
 }
 
-main .skill .box .illust img{
+.skill .box .illust img{
   width: 40%;
   height: auto;
 }
 
-main .skill .box p {
+.skill .box p {
   font-size: 0.7rem;
   width: 80%;
   margin: 0 auto;
@@ -309,7 +308,7 @@ main .skill .box p {
 
 /* ここからworks */
 
-main .works_list {
+.works_list {
   position: relative;
   width: 100%;
   background-color: #f8f8f4;
@@ -361,17 +360,17 @@ footer .copy small{
 
   /* ファーストビュー */
 
-  main .fv h1 {
+  .fv h1 {
     font-size: 2rem;
   }
 
-  main .fv .name {
+  .fv .name {
     font-size: 1.5rem;
   }
 
   /* スキル */
 
-  main .skill .box {
+  .skill .box {
     width: calc(100% / 3);
   }
   
@@ -428,68 +427,68 @@ footer .copy small{
 
   /* ファーストビュー */
 
-  main .fv {
+  .fv {
     background-image: url(../images/fv2sp.png);
   }
 
-  main .fv h1 {
+  .fv h1 {
     height: 9vh;
     top: 45%;
     font-size: 4.5rem;
   }
 
-  main .fv .name {
+  .fv .name {
     top: 58%;
     font-size: 2.5rem;
   }
 
   /* アバウト */
 
-  main .about .profile {
+  .about .profile {
     flex-direction: column;
     margin-top: 10%;
   }
 
-  main .about .profile .guide {
+  .about .profile .guide {
     width: 100%;
     margin-bottom: 5%;
   }
 
-  main .about .profile .name{
+  .about .profile .name{
     font-size: 1.4rem;
     text-align: center;
   }
 
   
-  main .about .profile .text {
+  .about .profile .text {
     font-size: 0.75rem;
     text-align: center;
   }
 
-  main .about .profile .photo {
+  .about .profile .photo {
     width: 100%;
     text-align: center;
     margin-bottom: 10%;
   }
 
-    main .about .profile .photo img {
+    .about .profile .photo img {
     width: 80%;
   }
 
   /* スキル */
 
-  main .skill {
+  .skill {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
   }
 
-  main .skill .box {
+  .skill .box {
     margin-bottom: 5%;
     width: 30%;
   }
 
-  main .skill .box:first-of-type {
+  .skill .box:first-of-type {
     margin-left: -1%;
   }
 
