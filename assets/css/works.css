@@ -43,7 +43,7 @@
   font-size: 1.2rem;
   font-weight: 600;
   text-align: center;
-  margin: 0 auto 1.5rem;
+  margin: 0 auto 0.5rem;
   color: #fff;
   background-color: #ec061d;
   border-radius: 50px;
@@ -69,6 +69,7 @@
   font-size: 1rem;
   padding-inline: 1em;
   color: #949c6b;
+  margin-bottom: 1rem;
 } 
 
 .works .explanation .text {
@@ -128,8 +129,11 @@
 /*---------- sns ----------*/
 
 .works .sns {
-  max-width: 80%;
   margin: 0 auto;
+}
+
+.works .sns ul li {
+  width: calc(70% / 4);
 }
 
 
