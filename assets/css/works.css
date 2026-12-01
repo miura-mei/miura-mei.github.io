@@ -1,0 +1,301 @@
+@charset "UTF-8";
+
+
+/*---------------- ここからworks 共通 ----------------*/
+
+main .works {
+  position: relative;
+  width: 100%;
+  background-color: #f8f8f4;
+  padding-top: 80px;
+  text-align: center;
+}
+
+main .works .box {
+  padding-top: 80px;
+}
+
+main .works h1 {
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 1%;
+}
+
+main .works h1::after {
+  content: "";
+  display: block;
+  margin: 0 auto;
+  width: 80%;
+  height: 1px;
+  background: #000;
+  margin-top: 8px;
+}
+
+main .works .tool {
+  text-align: center;
+  padding-bottom: 3%;
+}
+
+main .works h2 {
+  display: inline-block;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+  margin: 0 auto;
+  color: #fff;
+  background-color: #ec061d;
+  border-radius: 50px;
+  padding: 0.5em 1.5em;
+  letter-spacing: 0.1em;
+}
+
+/*---------------- ここまでworks 共通 ----------------*/
+
+/*---------------- 説明部分 ----------------*/
+
+main .works .explanation {
+  max-width: 70%;
+  margin: 0 auto 4%;
+  text-align: center;
+}
+
+main .works .explanation p {
+  font-size: 1rem;
+  padding-inline: 1em;
+  color: #949c6b;
+} 
+
+main .works .explanation .text {
+  letter-spacing: 0.03em;
+  font-size: 1rem;
+} 
+
+main .works .mockup {
+  flex: 1;
+}
+
+/*---------------- 説明部分 ----------------*/
+
+/*---------------- 作品リスト ----------------*/
+
+main .works ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+main .works ul li {
+  text-align: center;
+  width: calc(90% / 4);
+  margin-bottom: 1%;
+}
+
+main .works ul li span {
+  display: inline-block;
+  color: #191919;
+  font-size: 1rem;
+}
+
+main .works .inner li span:first-of-type {
+  margin-bottom: 10%;
+}
+
+main .works ul li img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+  box-shadow: 2px 2px 4px #9ca08d;
+}
+
+main .works ul li .mock {
+  box-shadow: none;
+  aspect-ratio: auto; 
+}
+
+/*---------- pgm ----------*/
+
+main .works .lp li {
+  width: calc(80% / 3);
+}
+
+/*---------- sns ----------*/
+
+main .works ul li video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform .4s ease;
+  box-shadow: 2px 2px 4px #9ca08d;
+}
+
+main .works .cam ul li img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+main .works .brand li img {
+  height: auto;
+}
+
+/*---------- EC 自主制作 ----------*/
+
+main .works .site .ec {
+  margin-top: 3%;
+}
+
+main .works .personal li {
+  width: calc(80% / 2);
+}
+
+main .works .personal img {
+  width: 100%;
+  height: auto;
+  object-fit: contain; /* 情報を切らない */
+  box-shadow: none;
+}
+
+main .works ul li img:hover {
+  opacity: 0.8;
+  filter: brightness(100%);
+  transform: scale(1.05);
+}
+
+/*---------------- 作品リスト ----------------*/
+
+
+/* ここまでworks */
+
+/* ここからfooter */
+
+footer {
+  background-color: #b7bd99;
+  color: #fff;
+  text-align: center;
+}
+
+footer .copy small{
+  line-height: 3;
+}
+
+/* ここまでfooter */
+
+/* -------- ここからレスポンシブ -------- */
+
+@media screen and (max-width:840px) {
+  
+  .pc {
+    display: none;
+  }
+
+  .sp {
+    display: block;
+  }
+
+  /* ファーストビュー */
+
+  main .fv h1 {
+    font-size: 2rem;
+  }
+
+  main .fv .name {
+    font-size: 1.5rem;
+  }
+
+  /* スキル */
+
+  main .skill .box {
+    width: calc(100% / 3);
+  }
+  
+}
+
+@media screen and (max-width:640px) {
+
+
+
+  /* ワークス */
+
+  main .works {
+    padding-top: 30%;
+  }
+
+  main .works h1 {
+    font-size: 1.5rem;
+    margin-top: 5%;
+  }
+
+  main .works .tool {
+    padding-bottom: 10%;
+  }
+
+  main .works .sns p, main .works .pgm p {
+    font-size: 0.75rem;
+  }
+
+  main .works h2 {
+    width: 50%;
+    padding: 0;
+  }
+
+  main .works .explanation {
+    display: block;
+    width: auto;
+    margin-bottom: 6%;
+    margin-left: 0;
+  }
+
+  main .works .explanation p {
+    font-size: 0.85rem;
+    padding-bottom: 8%
+  }
+
+  main .works ul {
+    gap: 0;
+    padding-bottom: 0;
+  }
+
+  main .works ul li {
+    width: calc(90% / 2);
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5%;
+  }
+
+  main .works ul li img {
+    transition: none;
+  }
+
+  main .works ul li img:hover {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  main .works .fd {
+    padding-top: 35%;
+  }
+
+  main .works .video {
+    padding-top: 35%;
+  }
+
+  main .works .site {
+    padding-top: 35%;    
+  }
+
+  main .works .brand li {
+    aspect-ratio: 0;
+  }
+  
+  main .works .personal li {
+    width: auto;
+}
+
+}
