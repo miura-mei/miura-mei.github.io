@@ -52,7 +52,7 @@
 }
 
 .works .area {
-  margin-bottom: 3rem;
+  margin-bottom: 5rem;
 }
 
 /*---------------- ここまでworks 共通 ----------------*/
@@ -145,6 +145,10 @@
 .works .sns ul li {
     width: calc((100% - 60px) / 4);
     margin-bottom: 1%;
+}
+
+.works .sns ul li img {
+    aspect-ratio: 1 / 1
 }
 
 
