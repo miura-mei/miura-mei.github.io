@@ -20,7 +20,7 @@ body {
   margin: 0;
   color: #1c1c1c;
   line-height: 1.8;
-  background-color: #f8f8f4;
+  background-image: url(../images/background.jpg);
   font-family: 'Ubuntu', 'Noto Sans JP', sans-serif;
   letter-spacing: 0.02em;
 }
