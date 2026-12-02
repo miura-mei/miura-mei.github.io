@@ -167,7 +167,7 @@ header ul li:first-of-type {
 
 /* ここからファーストビュー */
 
-.fv {
+/* .fv {
   position: relative;
   width: 100%;
   height: 100vh;
@@ -176,17 +176,7 @@ header ul li:first-of-type {
   background-repeat: no-repeat;
   background-size: cover;
   padding-bottom: 10%;
-}
-
-.fv .photo_fv {
-  width: 50%;
-  margin-right: auto;
-  margin-left: auto;
-}
-
-.fv .photo_fv img {
-  width: 100%;
-}
+} */
 
 .fv h1 {
   position: absolute;
@@ -206,7 +196,6 @@ header ul li:first-of-type {
 
 .fv .name {
   position: absolute;
-  /* width: 80%; */
   font-size: 5rem;
   top: 52%;
   left: 8%;
