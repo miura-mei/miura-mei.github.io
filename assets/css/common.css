@@ -23,6 +23,7 @@ body {
   background-image: url(../images/background.jpg);
   font-family: 'Ubuntu', 'Noto Sans JP', sans-serif;
   letter-spacing: 0.02em;
+  font-feature-settings: "palt";
 }
 
 body a {
@@ -171,26 +172,25 @@ header ul li:first-of-type {
 .fv h1 {
   font-size: 8rem;
   letter-spacing: 0.02em;
-  padding-top: 1%;
-  padding-right: 3%;
+  padding-top: 5rem;
   color: #00a87f;
   font-family: "Titan One", sans-serif;
   font-weight: 400;
   font-style: normal;
   text-align: center;
+  letter-spacing: 0.04em;
 }
 
 .fv .name {
   font-size: 5rem;
-  padding-top: .5%;
-  padding-right: 3%;
-  color: #00a87f;
+  padding-top: 1rem;
   font-family: "Titan One", sans-serif;
   font-weight: 400;
   font-style: normal;
   text-align: center;
   color: transparent;
-  -webkit-text-stroke: 1px #000;
+  -webkit-text-stroke: 1px #00a87f;
+  letter-spacing: 0.04em;
 }
 
 /* ここまでファーストビュー */
