@@ -238,13 +238,15 @@ header ul li:first-of-type {
 
 .skill .box {
   padding: 1rem;
-  background-color: #f8f8f4;
+  background-color: #2e5aa7;
   box-shadow: 2px 2px 4px #dadada;
   border-radius:6px;
 }
 
 .skill .box h3 {
   text-align: center;
+  color: #fff;
+  font-family: "Fredoka", sans-serif;
 }
 
 .skill .box .illust {
@@ -262,6 +264,7 @@ header ul li:first-of-type {
 .skill .box p {
   font-size: 0.8rem;
   margin: 0 auto;
+  color: #fff;
 }
 
 /* ここまでスキル */
