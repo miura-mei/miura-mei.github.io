@@ -193,7 +193,7 @@ header ul li:first-of-type {
 }
 
 .wave-line {
-    width: 70%;
+    width: 60%;
     height: 30px;
     margin: 0 auto;
 }
@@ -329,18 +329,27 @@ margin-left: 1%;
     justify-content: center;
     min-height: clamp(120px, 20vw, 240px);
     text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .category-item:nth-child(1),
 .category-item:nth-child(4) {
     background: #2e5aa7;
+    --item-color: #2e5aa7;
 }
 
 .category-item:nth-child(2),
 .category-item:nth-child(3) {
     background: #00a87f;
+    --item-color: #00a87f;
 }
 
+/* ホバー時 */
+.category-item:hover {
+    background: #fff;
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--item-color);
+}
 /* ここまでworks */
 
 /* ここからfooter */
