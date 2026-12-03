@@ -191,6 +191,7 @@ header ul li:first-of-type {
   display: flex;
   justify-content: space-between;
   margin-bottom: 5%;
+  margin: 0 auto;
 }
 
 .about .profile .guide {
@@ -226,12 +227,13 @@ header ul li:first-of-type {
 }
 
 .skill {
-  width: 100%;
+  width: 80%;
   display: flex;
   gap: 10px;
   flex-wrap: nowrap;
   justify-content: space-between;
   position: relative;
+  margin: 0 auto;
 }
 
 .skill .box {
