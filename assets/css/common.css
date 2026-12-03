@@ -21,7 +21,7 @@ body {
   color: #1c1c1c;
   line-height: 1.8;
   background-image: url(../images/background.jpg);
-  font-family: 'Ubuntu', 'Noto Sans JP', sans-serif;
+  font-family: 'Noto Sans JP', sans-serif;
   letter-spacing: 0.02em;
   font-feature-settings: "palt";
 }
@@ -44,7 +44,7 @@ img {
   font-size: 2.5rem;
   text-align: center;
   margin-bottom: 2rem;
-  font-family: "Nunito", sans-serif;
+  font-family: "Comfortaa", sans-serif;
   font-weight: 700;
   font-style: normal;
   color: #ed3101;
@@ -62,59 +62,16 @@ img {
 /* ----- ここからフェードイン ----- */
 
 .animation {
-  opacity: 0;
-  transition: opacity 1s, transform 2s;
-  transform: translateY(40px);
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity 1s ease,
+        transform 1s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.animation_2 {
-  opacity: 0;
-  transition: opacity 1s, transform 2s;
-  transform: translateY(50px);
-}
-
-.active {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-
-.animation-left {
-  opacity: 0;
-  transition: opacity 2s, transform 3s;
-  transform: translate(100px, 0);
-}
-
-.animation-left2 {
-  opacity: 0;
-  transition: opacity 2s, transform 3s;
-  transform: translate(100px, 0);
-}
-
-.active-left {
-  opacity: 1;
-  /* 表示させる */
-  transform: translate(0, 0);
-  /* 位置を最初の位置に戻す */
-}
-
-.animation-right {
-  opacity: 0;
-  transition: opacity 2s, transform 3s;
-  transform: translate(-100px, 0);
-}
-
-.animation-right2 {
-  opacity: 0;
-  transition: opacity 2s, transform 3s;
-  transform: translate(-100px, 0);
-}
-
-.active-right {
-  opacity: 1;
-  /* 表示させる */
-  transform: translate(0, 0);
-  /* 位置を最初の位置に戻す */
+.animation.active {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 
@@ -124,20 +81,20 @@ img {
 /* ここからヘッダー */
 
 header {
-  position: fixed;
-  z-index: 999;
-  width: 100%;
-  top: 0;
-  right: 0;
-  text-align: center;
+    position: fixed;
+    z-index: 999;
+    width: 100%;
+    top: 0;
+    right: 0;
+    text-align: center;
 }
 
 header ul {
-  height: 6vh;
-  line-height: 6vh;
-  display: flex;
-  justify-content: flex-end;
-  background-color: #2e5aa7;
+    height: 6vh;
+    line-height: 6vh;
+    display: flex;
+    justify-content: flex-end;
+    background-color: #2e5aa7;
 }
 
 header ul li {
@@ -147,7 +104,7 @@ header ul li {
 header ul li a {
   letter-spacing: 0.05em;
   font-size: 1.125rem;
-  font-family: "Ubuntu", sans-serif;
+  font-family: "Comfortaa", sans-serif;
   font-weight: 400;
   font-style: normal;
   color: #fff;
@@ -159,6 +116,16 @@ header ul li a:hover{
 
 header ul li:first-of-type {
   margin-bottom: 10%;
+}
+
+.header-wave {
+    display: block;
+    width: 100%;
+    height: 15px;
+}
+
+.header-wave path {
+    fill: #2e5aa7;
 }
 
 /* ここまでヘッダー */
@@ -317,7 +284,7 @@ margin-left: 1%;
 
 .category-list a {
   color: #fff;
-  font-family: "Nunito", sans-serif;
+  font-family: "Comfortaa", sans-serif;
   font-weight: 700;
   font-size: 1.75rem;
   letter-spacing: 0.1em;
