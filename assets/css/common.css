@@ -298,6 +298,9 @@ margin-left: 1%;
 
 .category-list a {
   color: #fff;
+  font-family: "Sora", sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
 }
 
 .category-item {
