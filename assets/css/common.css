@@ -44,7 +44,7 @@ img {
   font-size: 2.5rem;
   text-align: center;
   margin-bottom: 2rem;
-  font-family: "Sora", sans-serif;
+  font-family: "Nunito", sans-serif;
   font-weight: 700;
   font-style: normal;
   color: #ed3101;
@@ -317,7 +317,7 @@ margin-left: 1%;
 
 .category-list a {
   color: #fff;
-  font-family: "Sora", sans-serif;
+  font-family: "Nunito", sans-serif;
   font-weight: 700;
   font-size: 1.75rem;
   letter-spacing: 0.1em;
