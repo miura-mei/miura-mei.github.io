@@ -299,6 +299,10 @@ margin-left: 1%;
     margin: 0 auto;
 }
 
+.category-list a {
+  color: #fff;
+}
+
 .category-item {
     display: flex;
     align-items: center;
