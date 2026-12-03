@@ -185,6 +185,7 @@ header ul li:first-of-type {
     width: 80%;
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 5%;
     margin: 0 auto 2rem;
 }
@@ -215,17 +216,9 @@ header ul li:first-of-type {
     margin-bottom: 1em;
 }
 
-
-ポイントは3つ！
-
 /* ここまでabout */
 
 /* ここからスキル */
-
-.section-wrapper {
-  position: relative;
-  padding-bottom: 5%;
-}
 
 .skill {
   width: 80%;
@@ -234,7 +227,7 @@ header ul li:first-of-type {
   flex-wrap: nowrap;
   justify-content: space-between;
   position: relative;
-  margin: 0 auto;
+  margin: 0 auto 3rem;
 }
 
 .skill .box {
