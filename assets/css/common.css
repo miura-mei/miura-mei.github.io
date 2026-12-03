@@ -189,11 +189,11 @@ header ul li:first-of-type {
   color: transparent;
   -webkit-text-stroke: 2px #00a87f;
   letter-spacing: 0.04em;
-  margin-bottom: 3rem;
+  margin-bottom: 5rem;
 }
 
 .wave-line {
-    width: 60%;
+    width: 50%;
     height: 30px;
     margin: 0 auto;
 }
