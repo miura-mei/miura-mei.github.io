@@ -181,41 +181,42 @@ header ul li:first-of-type {
 
 /* ここからabout */
 
-.about {
-  position: relative;
-  width: 100%;
-}
-
 .about .profile {
-  width: 80%;
-  display: flex;
-  justify-content: space-between;
-  margin-bottom: 5%;
-  margin: 0 auto 2rem;
-}
-
-.about .profile .guide {
-  width: 60%;
-}
-
-.about .profile .name {
-  font-size: 1.4rem;
-  margin-bottom: 1em;
-  font-weight: 500;
-}
-
-.about .profile .text {
-  margin-bottom: 1em;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+    margin: 0 auto 2rem;
 }
 
 .about .profile .photo {
-  width: 40%;
-  text-align: center;
+    width: 35%;
+    text-align: center;
 }
 
 .about .profile .photo img {
-  width: 70%;
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
 }
+
+.about .profile .guide {
+    width: 60%;
+}
+
+.about .profile .name {
+    font-size: 1.4rem;
+    margin-bottom: 1em;
+    font-weight: 500;
+}
+
+.about .profile .text {
+    margin-bottom: 1em;
+}
+
+
+ポイントは3つ！
 
 /* ここまでabout */
 
