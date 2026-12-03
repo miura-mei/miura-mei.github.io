@@ -335,21 +335,22 @@ margin-left: 1%;
 .category-item:nth-child(1),
 .category-item:nth-child(4) {
     background: #2e5aa7;
+    color: #fff;
     --item-color: #2e5aa7;
 }
 
 .category-item:nth-child(2),
 .category-item:nth-child(3) {
     background: #00a87f;
+    color: #fff;
     --item-color: #00a87f;
 }
 
-/* ホバー時 */
 .category-item:hover {
     background: #fff;
-    color: transparent;
-    -webkit-text-stroke: 1.5px var(--item-color);
+    color: var(--item-color);
 }
+
 /* ここまでworks */
 
 /* ここからfooter */
