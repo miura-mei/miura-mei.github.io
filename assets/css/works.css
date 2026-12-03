@@ -30,19 +30,9 @@
 
 }
 
-/* .works h1::after {
-  content: "";
-  display: block;
-  margin: 0 auto;
-  width: 80%;
-  height: 1px;
-  background: #000;
-  margin-top: 1rem;
-} */
-
 .works .tool {
   text-align: center;
-  margin-bottom: 1.5rem;
+  margin-block: 1.5rem;
 }
 
 .works h2 {
