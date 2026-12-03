@@ -187,6 +187,7 @@ header ul li:first-of-type {
 }
 
 .about .profile {
+  width: 80%;
   display: flex;
   justify-content: space-between;
   margin-bottom: 5%;
