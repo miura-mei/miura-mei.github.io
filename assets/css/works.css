@@ -30,7 +30,7 @@
 
 }
 
-.works h1::after {
+/* .works h1::after {
   content: "";
   display: block;
   margin: 0 auto;
@@ -38,7 +38,7 @@
   height: 1px;
   background: #000;
   margin-top: 1rem;
-}
+} */
 
 .works .tool {
   text-align: center;
