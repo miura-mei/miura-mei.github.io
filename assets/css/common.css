@@ -191,11 +191,11 @@ header ul li:first-of-type {
   display: flex;
   justify-content: space-between;
   margin-bottom: 5%;
-  margin: 0 auto;
+  margin: 0 auto 2rem;
 }
 
 .about .profile .guide {
-  width: 50%;
+  width: 60%;
 }
 
 .about .profile .name {
@@ -209,7 +209,7 @@ header ul li:first-of-type {
 }
 
 .about .profile .photo {
-  width: 50%;
+  width: 40%;
   text-align: center;
 }
 
@@ -238,14 +238,14 @@ header ul li:first-of-type {
 
 .skill .box {
   padding: 1rem;
-  background-color: #2e5aa7;
+  background-color: #fff;
   box-shadow: 2px 2px 4px #dadada;
   border-radius:6px;
 }
 
 .skill .box h3 {
   text-align: center;
-  color: #fff;
+  color: #2e5aa7;
   font-family: "Fredoka", sans-serif;
 }
 
@@ -264,7 +264,7 @@ header ul li:first-of-type {
 .skill .box p {
   font-size: 0.8rem;
   margin: 0 auto;
-  color: #fff;
+  color: #2e5aa7;
 }
 
 /* ここまでスキル */
