@@ -1,145 +1,488 @@
-<!DOCTYPE html>
-<html lang="ja">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="favicon.ico">
-    <title>MIURA MEI｜PORTFOLIO</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-    href="https://fonts.googleapis.com/css2?family=Carter+One&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Josefin+Sans:wght@300;400;500;600;700&family=Dancing+Script:wght@400..700&family=Noto+Sans+JP:wght@100;300;400;500;700;900&family=Nunito:wght@400;500;600;700;800;900&family=Press+Start+2P&family=Rubik+Iso&family=Rubik+Spray+Paint&family=Titan+One&display=swap"
-    rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/common.css">
-    <script src="assets/js/jquery-3.6.1.min.js"></script>
-    <script src="assets/js/fadein.js"></script>
-</head>
-<body>
-<!--↓ここから「header」-->
-<header>
-    <nav>
-        <ul>
-            <li><a href="#">TOP</a></li>
-            <li><a href="#contents_01">ABOUT</a></li>
-            <li><a href="#contents_02">WORKS</a></li>
-        </ul>
-    </nav>
-</header>
-<!--↑ここまで「header」-->
-<!--↓ここから「main」-->
-<main>
+@charset "UTF-8";
 
 
-    <!--↓ここから「ファーストビュー」-->
-    <div class="fv">
-        <!-- <div class="fluid_01"></div> -->
-        <h1 class="animation-right2">Portfolio</h1>
-        <p class="name animation-right2">MIURA MEI</p>
-        <div class="wave-line">
-            <svg viewBox="0 0 360 45" preserveAspectRatio="none">
-                <path d="M0 22 Q7.5 10 15 22 T30 22 T45 22 T60 22 T75 22 T90 22 T105 22 T120 22 T135 22 T150 22 T165 22 T180 22 T195 22 T210 22 T225 22 T240 22 T255 22 T270 22 T285 22 T300 22 T315 22 T330 22 T345 22 T360 22" />
-            </svg>
-        </div>
-        <!-- <div class="fluid_02"></div> -->
-    </div>
+/* 共通項 */
+body h1,
+h2,
+h3,
+h4,
+ul,
+p,
+dl,
+dd,
+dt {
+  margin: 0;
+  list-style: none;
+  padding: 0;
+}
 
-    <!--↑ここまで「ファーストビュー」-->
-    <div class="inner">
-        <!--↓ここから「works」-->
-        <section id="contents_02" class="works_list">
-            <h2>
-                WORKS
-            </h2>
-            <div class="category-list">
-                <a href="works/lp.html" class="category-item">LP</a>
-                <a href="works/graphic.html" class="category-item">GRAPHIC</a>
-                <a href="works/sns.html" class="category-item">SNS</a>
-                <a href="works/other.html" class="category-item">Other</a>
-            </div>
-        </section>
-        <!--↓ここまで「works」-->
-        <!--↓ここから「about」-->
-        <section id="contents_01" class="about">
-            <h2>
-                ABOUT
-            </h2>
-            <div class="profile">
-                <div class="photo">
-                    <img src="assets/images/pf.JPG" alt="プロフィール画像">
-                </div>
-                <div class="guide">
-                    <p class="name animation">
-                        三浦 芽依
-                    </p>
+body {
+  margin: 0;
+  color: #1c1c1c;
+  line-height: 1.8;
+  background-image: url(../images/background.jpg);
+  font-family: 'Noto Sans JP', sans-serif;
+  letter-spacing: 0.02em;
+  font-feature-settings: "palt";
+}
 
-                    <p class="text animation">
-                        1990年、大阪府大阪市出身。<br>
-                        2023年に職業訓練校にてWeb制作の基礎を学んだ後、<br>
-                        SNS運用向けの画像・動画制作を中心に、<br class="sp">デザインの仕事に従事し、<br>
-                        限られた空間の中で“伝えること”を意識しながら、<br class="sp">制作を行いました。<br>
-                        今後はWeb領域にも幅を広げ、<br class="sp">取り組んでいきたいと考えております。<br>
-                    </p>
-                </div>
-            </div>
-        </section>
-        <!--↑ここまで「about」-->
+body a {
+  text-decoration: none;
+  color: #1c1c1c;
+}
 
-        <!--↓ここから「skill」-->
-        <div class="section-wrapper">
-        <section class="skill">
-            <div class="box animation">
-                <h3>Photoshop</h3>
-                <div class="illust"><img src="assets/images/ps2.png" alt="Photoshop"></div>
-                <p class="pc">写真等の素材の加工ができ、バナーやデザインカンプの作成が可能です。</p>
-            </div>
-            <div class="box animation">
-                <h3>Illustrator</h3>
-                <div class="illust"><img src="assets/images/ai2.png" alt="Illustrator"></div>
-                <p class="pc">基本操作を理解し、アイコンやロゴ、バナー等の作成が可能です。</p>
-            </div>
-                    <div class="box animation">
-                <h3>Premiere Pro</h3>
-                <div class="illust"><img src="assets/images/pr2.png" alt="Premiere Pro"></div>
-                <p class="pc">カット編集やテロップの挿入、BGMの追加などの基本的な動画編集ができます。</p>
-            </div>
-                    <div class="box animation">
-                <h3>HTML5</h3>
-                <div class="illust"><img src="assets/images/html2.png" alt="HTML"></div>
-                <p class="pc">文書構造や文法を理解し、分かりやすいマークアップすることが可能です。</p>
-            </div>
-            <div class="box animation">
-                <h3>CSS</h3>
-                <div class="illust"><img src="assets/images/css2.png" alt="CSS"></div>
-                <p class="pc">セレクタやプロパティを理解し、見た目を整えます。</p>
-            </div>
-            <div class="box animation">
-                <h3>JS&nbsp;/&nbsp;jQuery</h3>
-                <div class="illust"><img src="assets/images/js2.png" alt="JavaScript/jQuery"></div>
-                <p class="pc">基本を理解し、動きのあるページを作成することが可能です。</p>
-            </div>
-            <!--<div class="box animation">
-                <h3>Figma</h3>
-                <div class="illust"><img src="assets/images/figma.png" alt="Figma"></div>
-                <p class="pc">基本操作を理解し、ワイヤーフレームやデザインカンプの作成が可能です。</p>
-            </div>-->
-        </section>
-        </div>
-        <!--↑ここまで「skill」-->
+img {
+  vertical-align: bottom;
+}
 
-    </div>
-</main>
-<!--↑ここまで「main」-->
+.inner {
+  width: 85%;
+  margin: 0 auto;
+}
 
-<!--↓ここから「footer」-->
-<footer>
-    <p class="copy">
-        <small>
-            &copy; 2025 miuramei All rights Reserved
-        </small>
-    </p>
-</footer>
-<!--↑ここまで「footer」-->
-</body>
+.inner h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-family: "Comfortaa", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #ed3101;
+}
 
-</html>
+
+.pc {
+  display: block;
+}
+
+.sp {
+  display: none;
+}
+
+/* ----- ここからフェードイン ----- */
+
+.animation {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity 1s ease,
+        transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animation.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ----- ここまでフェードイン ----- */
+
+
+/* ここからヘッダー */
+
+header {
+    position: fixed;
+    z-index: 999;
+    width: 100%;
+    top: 0;
+    right: 0;
+    text-align: center;
+}
+
+header ul {
+    height: 6vh;
+    line-height: 6vh;
+    display: flex;
+    justify-content: flex-end;
+    background-color: #2e5aa7;
+}
+
+header ul li {
+  margin-right: 5%;
+}
+
+header ul li a {
+  letter-spacing: 0.05em;
+  font-size: 1.125rem;
+  font-family: "Comfortaa", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #fff;
+}
+
+header ul li a:hover{
+  text-decoration: underline;
+}
+
+header ul li:first-of-type {
+  margin-bottom: 10%;
+}
+
+.header-wave {
+    display: block;
+    width: 100%;
+    height: 15px;
+}
+
+.header-wave path {
+    fill: #2e5aa7;
+}
+
+/* ここまでヘッダー */
+
+/* ここからファーストビュー */
+
+
+.fv h1 {
+  font-size: 8rem;
+  padding-top: 10rem;
+  line-height: 1;
+  color: #00a87f;
+  font-family: "Titan One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  letter-spacing: 0.04em;
+}
+
+.fv .name {
+  font-size: 5rem;
+  padding-top: 1rem;
+  line-height: 1;
+  font-family: "Titan One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  color: transparent;
+  -webkit-text-stroke: 2px #00a87f;
+  letter-spacing: 0.04em;
+  margin-bottom: 5rem;
+}
+
+.wave-line {
+    width: 50%;
+    height: 30px;
+    margin: 0 auto;
+}
+
+.wave-line svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.wave-line path {
+    fill: none;
+    stroke: #00a87f;
+    stroke-width: 2;
+}
+
+/* ここまでファーストビュー */
+
+/* ここからabout */
+
+.about {
+  position: relative;
+  width: 100%;
+}
+
+.about .profile {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5%;
+}
+
+.about .profile .guide {
+  width: 50%;
+}
+
+.about .profile .name {
+  font-size: 1.4rem;
+  margin-bottom: 1em;
+  font-weight: 500;
+}
+
+.about .profile .text {
+  margin-bottom: 1em;
+}
+
+.about .profile .photo {
+  width: 50%;
+  text-align: center;
+}
+
+.about .profile .photo img {
+  width: 70%;
+}
+
+/* ここまでabout */
+
+/* ここからスキル */
+
+.section-wrapper {
+  position: relative;
+  padding-bottom: 5%;
+}
+
+.skill {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  position: relative;
+}
+
+.skill .box {
+  padding-bottom: 1%;
+  background-color: #f8f8f4;
+  margin-right: 1%;
+  box-shadow: 2px 2px 4px #dadada;
+  border-radius:6px;
+}
+
+.skill .box:first-of-type {
+margin-left: 1%;
+}
+
+.skill .box .illust {
+  margin-bottom: 8%;
+  text-align: center;
+}
+
+.skill .box .illust img{
+  width: 40%;
+  height: auto;
+}
+
+.skill .box p {
+  font-size: 0.7rem;
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* ここまでスキル */
+
+
+/* ここからworks */
+
+.works_list {
+  position: relative;
+  width: 100%;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.category-list a {
+  color: #fff;
+  font-family: "Comfortaa", sans-serif;
+  font-weight: 700;
+  font-size: 1.75rem;
+  letter-spacing: 0.1em;
+}
+
+.category-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: clamp(120px, 20vw, 240px);
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    box-sizing: border-box;
+    border: 2px solid transparent;
+}
+
+.category-item:nth-child(1),
+.category-item:nth-child(4) {
+    background: #2e5aa7;
+    color: #fff;
+    --item-color: #2e5aa7;
+}
+
+.category-item:nth-child(2),
+.category-item:nth-child(3) {
+    background: #00a87f;
+    color: #fff;
+    --item-color: #00a87f;
+}
+
+.category-item:hover {
+    background: #fff;
+    color: var(--item-color);
+    border: 2px solid var(--item-color);
+}
+
+/* ここまでworks */
+
+/* ここからfooter */
+
+footer {
+  background-color: #2e5aa7;
+  color: #fff;
+  text-align: center;
+}
+
+footer .copy small{
+  line-height: 3;
+}
+
+/* ここまでfooter */
+
+/* -------- ここからレスポンシブ -------- */
+
+@media screen and (max-width:840px) {
+  
+  .pc {
+    display: none;
+  }
+
+  .sp {
+    display: block;
+  }
+
+  /* ファーストビュー */
+
+  .fv h1 {
+    font-size: 2rem;
+  }
+
+  .fv .name {
+    font-size: 1.5rem;
+  }
+
+  /* スキル */
+
+  .skill .box {
+    width: calc(100% / 3);
+  }
+  
+}
+
+@media screen and (max-width:640px) {
+
+  /* -------- 共通項 -------- */
+
+  body {
+    font-size: 0.875rem;
+  }
+
+  img {
+    height: auto;
+  }
+
+  h2 {
+    margin-bottom: 5%;
+    width: 40%;
+    font-size: 2.5rem;
+  }
+
+  .animation,
+  .animation_2,
+  .animation-left,
+  .animation-left2,
+  .animation-right,
+  .animation-right2 {
+      opacity: 1;
+      /* 表示させる */
+      transform: translate(0, 0);
+      /* 位置を最初の位置に戻す */
+  }
+
+  /* -------- ヘッダー -------- */
+
+  header {
+    width: 100%;
+    background-color: #f3f3f3;
+  }
+
+  header ul {
+    justify-content: space-around;
+  }
+
+  header ul li {
+    width: 20%;
+  }
+
+  header ul li a {
+    font-size: 0.75rem;
+  }
+
+  /* ファーストビュー */
+
+  .fv {
+    background-image: url(../images/fv2sp.png);
+  }
+
+  .fv h1 {
+    height: 9vh;
+    top: 45%;
+    font-size: 4.5rem;
+  }
+
+  .fv .name {
+    top: 58%;
+    font-size: 2.5rem;
+  }
+
+  /* アバウト */
+
+  .about .profile {
+    flex-direction: column;
+    margin-top: 10%;
+  }
+
+  .about .profile .guide {
+    width: 100%;
+    margin-bottom: 5%;
+  }
+
+  .about .profile .name{
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  
+  .about .profile .text {
+    font-size: 0.75rem;
+    text-align: center;
+  }
+
+  .about .profile .photo {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10%;
+  }
+
+    .about .profile .photo img {
+    width: 80%;
+  }
+
+  /* スキル */
+
+  .skill {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .skill .box {
+    margin-bottom: 5%;
+    width: 30%;
+  }
+
+  .skill .box:first-of-type {
+    margin-left: -1%;
+  }
+
+
+
+}
