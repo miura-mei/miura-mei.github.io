@@ -294,22 +294,35 @@ margin-left: 1%;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
 }
 
 .category-item {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 120px;
-    background: #eee;
+    min-height: clamp(120px, 20vw, 240px);
     text-decoration: none;
 }
+
+.category-item:nth-child(1),
+.category-item:nth-child(4) {
+    background: #2e5aa7;
+}
+
+.category-item:nth-child(2),
+.category-item:nth-child(3) {
+    background: #00a87f;
+}
+
 /* ここまでworks */
 
 /* ここからfooter */
 
 footer {
-  background-color: #b7bd99;
+  background-color: #2e5aa7;
   color: #fff;
   text-align: center;
 }
