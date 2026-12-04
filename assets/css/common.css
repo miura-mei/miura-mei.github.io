@@ -183,28 +183,7 @@ header ul li:first-of-type {
 
 .about .profile {
     width: 80%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0;
-    margin: 0 auto 2rem;
-    transform: translateX(2%);
-}
-
-.about .profile .photo {
-    width: 35%;
-    text-align: center;
-}
-
-.about .profile .photo img {
-    width: 80%;
-    height: auto;
-    display: block;
     margin: 0 auto;
-}
-
-.about .profile .guide {
-    width: 60%;
 }
 
 .about .profile .name {
