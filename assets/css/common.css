@@ -345,6 +345,7 @@ header ul li:first-of-type {
     background: #fff;
     color: var(--item-color);
     border: 2px solid var(--item-color);
+    background: rgba(255, 255, 255, 0.5);
 }
 
 /* ここまでworks */
