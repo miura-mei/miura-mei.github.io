@@ -78,9 +78,10 @@ img {
 /* ----- ここまでフェードイン ----- */
 
 .wave-line {
-    width: 100%;
+    width: 60%;
     height: 45px;
     overflow: hidden;
+    margin: 0 auto;
 }
 
 .wave-track {
