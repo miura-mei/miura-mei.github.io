@@ -77,6 +77,35 @@ img {
 
 /* ----- ここまでフェードイン ----- */
 
+.wave-line {
+    width: 100%;
+    height: 45px;
+    overflow: hidden;
+}
+
+.wave-line svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.wave-line path {
+    fill: none;
+    stroke: #00a87f;
+    stroke-width: 2;
+    stroke-dasharray: 360;
+    animation: wave-move 3s linear infinite;
+}
+
+@keyframes wave-move {
+    from {
+        stroke-dashoffset: 360;
+    }
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
 
 /* ここからヘッダー */
 
