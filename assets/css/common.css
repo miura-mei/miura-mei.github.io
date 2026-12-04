@@ -168,13 +168,13 @@ header ul li:first-of-type {
 /* ここからファーストビュー */
 
 
-.fv {
+/* .fv {
   background: url(../images/fv_bg.png);
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
   top: 10%;
-}
+} */
 
 .fv h1 {
   font-size: 8rem;
