@@ -177,29 +177,29 @@ header ul li:first-of-type {
 } */
 
 .fv h1 {
-  font-size: 8rem;
-  padding-top: 10rem;
-  line-height: 1;
-  color: #00a87f;
-  font-family: "Titan One", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-  text-align: center;
-  letter-spacing: 0.04em;
+    font-size: 8rem;
+    padding-top: 10rem;
+    line-height: 1;
+    color: #00a87f;
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    letter-spacing: 0.04em;
 }
 
 .fv .name {
-  font-size: 5rem;
-  padding-top: 1rem;
-  line-height: 1;
-  font-family: "Titan One", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-  text-align: center;
-  color: transparent;
-  -webkit-text-stroke: 2px #00a87f;
-  letter-spacing: 0.04em;
-  margin-bottom: 5rem;
+    font-size: 5rem;
+    padding-top: 1rem;
+    line-height: 1;
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    color: transparent;
+    -webkit-text-stroke: 2px #00a87f;
+    letter-spacing: 0.04em;
+    margin-bottom: 5rem;
 }
 
 .wave-line {
@@ -246,44 +246,44 @@ header ul li:first-of-type {
 /* ここからスキル */
 
 .skill {
-  max-width: 80%;
-  display: flex;
-  gap: 10px;
-  flex-wrap: nowrap;
-  justify-content: space-between;
-  position: relative;
-  margin: 0 auto 3rem;
+    max-width: 80%;
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    position: relative;
+    margin: 0 auto 3rem;
 }
 
 .skill .box {
-  padding: 1rem;
-  background-color: #fff;
-  box-shadow: 2px 2px 4px #dadada;
-  border-radius:6px;
+    padding: 1rem;
+    background-color: #fff;
+    box-shadow: 2px 2px 4px #dadada;
+    border-radius:6px;
 }
 
 .skill .box h3 {
-  text-align: center;
-  color: #2e5aa7;
-  font-family: "Fredoka", sans-serif;
+    text-align: center;
+    color: #2e5aa7;
+    font-family: "Fredoka", sans-serif;
 }
 
 .skill .box .illust {
-  margin-bottom: 1rem;
-  text-align: center;
-  width: 40%;
-  margin: 0 auto;
+    margin-bottom: 1rem;
+    text-align: center;
+    width: 40%;
+    margin: 0 auto;
 }
 
 .skill .box .illust img{
-  width: 100%;
-  height: auto;
+    width: 100%;
+    height: auto;
 }
 
 .skill .box p {
-  font-size: 0.8rem;
-  margin: 0 auto;
-  color: #2e5aa7;
+    font-size: 0.8rem;
+    margin: 0 auto;
+    color: #2e5aa7;
 }
 
 /* ここまでスキル */
@@ -292,10 +292,10 @@ header ul li:first-of-type {
 /* ここからworks */
 
 .works_list {
-  position: relative;
-  width: 100%;
-  margin-block: 3rem 5rem;
-  text-align: center;
+    position: relative;
+    width: 100%;
+    margin-block: 3rem 5rem;
+    text-align: center;
 }
 
 .category-list {
@@ -308,11 +308,11 @@ header ul li:first-of-type {
 }
 
 .category-list a {
-  color: #fff;
-  font-family: "Fredoka", sans-serif;
-  font-weight: 700;
-  font-size: 1.75rem;
-  letter-spacing: 0.1em;
+    color: #fff;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: 1.75rem;
+    letter-spacing: 0.1em;
 }
 
 .category-item {
@@ -351,13 +351,13 @@ header ul li:first-of-type {
 /* ここからfooter */
 
 footer {
-  background-color: #2e5aa7;
-  color: #fff;
-  text-align: center;
+    background-color: #2e5aa7;
+    color: #fff;
+    text-align: center;
 }
 
 footer .copy small{
-  line-height: 3;
+    line-height: 3;
 }
 
 /* ここまでfooter */
