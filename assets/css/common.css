@@ -230,6 +230,10 @@ header ul li:first-of-type {
     margin: 0 auto;
 }
 
+.about .profile .guide {
+    margin-bottom: 3rem;
+}
+
 .about .profile .name {
     font-size: 1.4rem;
     margin-bottom: 1em;
@@ -302,7 +306,7 @@ header ul li:first-of-type {
 .category-list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    gap: 10px;
     width: 90%;
     max-width: 700px;
     margin: 0 auto;
