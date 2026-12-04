@@ -83,26 +83,32 @@ img {
     overflow: hidden;
 }
 
-.wave-line svg {
-    width: 100%;
+.wave-track {
+    display: flex;
+    width: 200%;
     height: 100%;
+    animation: wave-flow 8s linear infinite;
+}
+
+.wave-track svg {
+    width: 50%;
+    height: 100%;
+    flex-shrink: 0;
     overflow: visible;
 }
 
-.wave-line path {
+.wave-track path {
     fill: none;
     stroke: #00a87f;
     stroke-width: 2;
-    stroke-dasharray: 360;
-    animation: wave-move 3s linear infinite;
 }
 
-@keyframes wave-move {
+@keyframes wave-flow {
     from {
-        stroke-dashoffset: 360;
+        transform: translateX(0);
     }
     to {
-        stroke-dashoffset: 0;
+        transform: translateX(-50%);
     }
 }
 
@@ -166,8 +172,8 @@ header ul li:first-of-type {
   background: url(../images/fv_bg.png);
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 70%;
-
+  background-size: contain;
+  top: 10%;
 }
 
 .fv h1 {
