@@ -87,7 +87,7 @@ img {
     display: flex;
     width: 200%;
     height: 100%;
-    animation: wave-flow 8s linear infinite;
+    animation: wave-flow 15s linear infinite;
 }
 
 .wave-track svg {
