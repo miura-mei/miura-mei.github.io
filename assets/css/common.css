@@ -322,9 +322,10 @@ header ul li:first-of-type {
 }
 
 .about .profile .text p {
+    width: fit-content;
+    margin: 0 auto;
     padding: 15px 0;
     border-bottom: 2px dotted #2e5aa7;
-    
 }
 
 .about .profile .text p:last-child {
