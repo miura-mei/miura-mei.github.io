@@ -50,7 +50,6 @@ img {
   color: #ed3101;
 }
 
-
 .pc {
   display: block;
 }
@@ -73,46 +72,6 @@ img {
     opacity: 1;
     transform: translateY(0);
 }
-
-
-/* ----- ここまでフェードイン ----- */
-/* 
-.wave-line {
-    width: 60%;
-    height: 45px;
-    overflow: hidden;
-    margin: 0 auto;
-}
-
-.wave-track {
-    display: flex;
-    width: 200%;
-    height: 100%;
-    animation: wave-flow 15s linear infinite;
-}
-
-.wave-track svg {
-    width: 50%;
-    height: 100%;
-    flex-shrink: 0;
-    overflow: visible;
-}
-
-.wave-track path {
-    fill: none;
-    stroke: #00a87f;
-    stroke-width: 2;
-}
-
-@keyframes wave-flow {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(-50%);
-    }
-} */
-
 
 /* ここからヘッダー */
 
