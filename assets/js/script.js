@@ -3,16 +3,13 @@ window.addEventListener("load", function () {
 
     if (!loading) return;
 
-    // このタブですでに表示済みなら、すぐ非表示
-    if (sessionStorage.getItem("loadingShown")) {
-        loading.classList.add("loaded");
-        return;
-    }
+    // すでに表示済みなら何もしない
+    if (sessionStorage.getItem("loadingShown")) return;
 
-    // 初回表示の記録
+    // 表示済みとして記録
     sessionStorage.setItem("loadingShown", "true");
 
-    // 2秒後にローディングを終了
+    // 2秒後にフェードアウト
     setTimeout(function () {
         loading.classList.add("loaded");
     }, 2000);
