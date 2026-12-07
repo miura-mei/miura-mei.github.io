@@ -1,16 +1,21 @@
-window.addEventListener("load", function () {
+document.addEventListener("DOMContentLoaded", function () {
     const loading = document.querySelector(".loading");
 
     if (!loading) return;
 
     // すでに表示済みなら何もしない
-    if (sessionStorage.getItem("loadingShown")) return;
+    if (sessionStorage.getItem("loadingShown") === "true") {
+        return;
+    }
 
-    // 表示済みとして記録
-    sessionStorage.setItem("loadingShown", "true");
+    // 初回だけ表示
+    loading.classList.add("show");
 
-    // 2秒後にフェードアウト
-    setTimeout(function () {
-        loading.classList.add("loaded");
-    }, 2000);
+    window.addEventListener("load", function () {
+        sessionStorage.setItem("loadingShown", "true");
+
+        setTimeout(function () {
+            loading.classList.add("loaded");
+        }, 2000);
+    });
 });
