@@ -189,7 +189,7 @@ header ul li:first-of-type {
 }
 
 .loading_content h1 {
-    font-size: 8rem;
+    font-size: clamp(3rem, 8vw, 7rem);
     line-height: 1;
     color: #00a87f;
     font-family: "Titan One", sans-serif;
@@ -199,7 +199,7 @@ header ul li:first-of-type {
 }
 
 .loading_content p {
-    font-size: 5rem;
+    font-size: clamp(2rem, 5vw, 5rem);
     padding-top: 1rem;
     line-height: 1;
     font-family: "Titan One", sans-serif;
