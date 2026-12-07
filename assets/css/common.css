@@ -267,6 +267,15 @@ header ul li:first-of-type {
     text-align: center;
 }
 
+.about .profile .text p {
+    padding: 15px 0;
+    border-bottom: 1px dotted #2e5aa7;
+}
+
+.about .profile .text p:last-child {
+    border-bottom: none;
+}
+
 /* ここまでabout */
 
 /* ここからスキル */
