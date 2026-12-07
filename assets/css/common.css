@@ -114,27 +114,6 @@ img {
 }
 
 
-.loading-content {
-    text-align: center;
-}
-
-.loading-content p {
-    font-size: 3rem;
-    font-family: "Titan One", sans-serif;
-    color: #00a87f;
-}
-
-.loading-content span {
-    color: #2e5aa7;
-    letter-spacing: 0.2em;
-}
-
-.loading.loaded {
-    opacity: 0;
-    visibility: hidden;
-}
-
-
 /* ここからヘッダー */
 
 header {
@@ -187,16 +166,46 @@ header ul li:first-of-type {
 
 /* ここまでヘッダー */
 
+
+/* ここからローディング */
+
+.loading-content {
+    text-align: center;
+}
+
+.loading_content h1 {
+    font-size: 8rem;
+    padding-top: 10rem;
+    line-height: 1;
+    color: #00a87f;
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0.04em;
+}
+
+.loading-content p {
+    font-size: 5rem;
+    padding-top: 1rem;
+    line-height: 1;
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: transparent;
+    -webkit-text-stroke: 2px #00a87f;
+    letter-spacing: 0.04em;
+    margin-bottom: 5rem;
+}
+
+.loading.loaded {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* ここまでローディング */
+
 /* ここからファーストビュー */
 
-
-/* .fv {
-  background: url(../images/fv_bg.png);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-  top: 10%;
-} */
 
 .fv h1 {
     font-size: 8rem;
