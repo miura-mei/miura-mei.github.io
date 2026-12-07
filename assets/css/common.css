@@ -169,6 +169,7 @@ header ul li:first-of-type {
 
 /* ここからローディング */
 
+/* ローディング画面 */
 .loading {
     position: fixed;
     top: 0;
@@ -176,18 +177,25 @@ header ul li:first-of-type {
     width: 100%;
     height: 100vh;
     background: #fff;
+    background-image: url(../images/background.jpg);
     display: flex;
     justify-content: center;
     align-items: center;
     z-index: 9999;
     transition: opacity 0.8s ease, visibility 0.8s ease;
-    background-image: url(../images/background.jpg);
 }
 
+/* 2回目以降は最初から非表示 */
+.skip-loading .loading {
+    display: none;
+}
+
+/* ローディング内のコンテンツ */
 .loading_content {
     text-align: center;
 }
 
+/* PORTFOLIO */
 .loading_content h1 {
     font-size: clamp(3rem, 8vw, 7rem);
     line-height: 1;
@@ -198,6 +206,7 @@ header ul li:first-of-type {
     letter-spacing: 0.04em;
 }
 
+/* MIURA MEI */
 .loading_content p {
     font-size: clamp(2rem, 5vw, 5rem);
     padding-top: 1rem;
@@ -211,11 +220,13 @@ header ul li:first-of-type {
     margin-bottom: 5rem;
 }
 
+/* フェードアウト */
 .loading.loaded {
     opacity: 0;
     visibility: hidden;
 }
 
+/* プログレスバー */
 .progress {
     width: 50%;
     max-width: 220px;
@@ -241,6 +252,7 @@ header ul li:first-of-type {
     }
 }
 
+/* LOADING... */
 .loading_text {
     font-size: 0.8rem;
     color: #2e5aa7;
