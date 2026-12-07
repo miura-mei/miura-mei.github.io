@@ -114,6 +114,27 @@ img {
 }
 
 
+.loading-content {
+    text-align: center;
+}
+
+.loading-content p {
+    font-size: 3rem;
+    font-family: "Titan One", sans-serif;
+    color: #00a87f;
+}
+
+.loading-content span {
+    color: #2e5aa7;
+    letter-spacing: 0.2em;
+}
+
+.loading.loaded {
+    opacity: 0;
+    visibility: hidden;
+}
+
+
 /* ここからヘッダー */
 
 header {
