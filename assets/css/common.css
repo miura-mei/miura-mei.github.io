@@ -207,7 +207,7 @@ header ul li:first-of-type {
 /* ここからファーストビュー */
 
 
-.fv h1 {
+/* .fv h1 {
     font-size: 8rem;
     padding-top: 10rem;
     line-height: 1;
@@ -249,7 +249,7 @@ header ul li:first-of-type {
     fill: none;
     stroke: #00a87f;
     stroke-width: 2;
-}
+} */
 
 /* ここまでファーストビュー */
 
