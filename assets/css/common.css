@@ -568,13 +568,5 @@ footer .copy small{
     margin-left: -1%;
   }
 
-.loading {
-    background: red !important;
-}
-
-.loading_content h1 {
-    font-size: 100px !important;
-    color: blue !important;
-}
 
 }
