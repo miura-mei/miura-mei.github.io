@@ -79,50 +79,57 @@
 
 /*---------------- 作品リスト ----------------*/
 
+
+/* 共通 */
 .works ul {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    /* gap: 20px; */
-}
-
-.works ul li {
-    width: calc(90% / 4);
-    margin-bottom: 1%;
-    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 90%;
+    margin: 0 auto;
+    gap: 2px;
+    background: #2e5aa7;
     border: 2px solid #2e5aa7;
-    box-sizing: border-box;
+    padding: 2px;
 }
 
+/* LPだけ3列 */
+.works .lp ul {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* 各カード */
+.works ul li {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    background: #fff;
+}
+
+/* リンク */
 .works ul li a {
     display: block;
     color: #191919;
     text-decoration: none;
 }
 
-.works ul li span {
-    display: block;
-    padding: 15px 5px;
-    border: 2px solid #2e5aa7;
-    font-size: 1rem;
-}
-
+/* 画像 */
 .works ul li img {
     display: block;
     width: 100%;
     height: auto;
     object-fit: contain;
     transition: transform .4s ease;
-    box-shadow: 2px 2px 4px #9ca08d;
-}
-
-/* モックアップ画像 */
-.works ul li .mock {
     box-shadow: none;
-    aspect-ratio: auto;
 }
 
+/* 説明文 */
+.works ul li span {
+    display: block;
+    padding: 15px 5px;
+    border-top: 2px dotted #2e5aa7;
+    color: #191919;
+    font-size: 1rem;
+}
 
 
 /* .works ul {
@@ -161,14 +168,9 @@
 
 /*---------- pgm ----------*/
 
-.works ul {
-  max-width: 90%;
-  margin: 0 auto;
-}
-
-.works .lp ul li {
+/* .works .lp ul li {
   width: calc(80% / 3);
-}
+} */
 
 /*---------- sns ----------*/
 
