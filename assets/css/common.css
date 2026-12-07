@@ -292,7 +292,8 @@ header ul li:first-of-type {
 
 .about .profile .text p {
     padding: 15px 0;
-    border-bottom: 1px dotted #2e5aa7;
+    border-bottom: 2px dotted #2e5aa7;
+    
 }
 
 .about .profile .text p:last-child {
