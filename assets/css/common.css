@@ -568,15 +568,13 @@ footer .copy small{
     margin-left: -1%;
   }
 
-.loading .loading_content h1 {
-    font-size: 8rem;
-    color: #00a87f;
+.loading {
+    background: red !important;
 }
 
-.loading .loading_content p {
-    font-size: 5rem;
-    color: transparent;
-    -webkit-text-stroke: 2px #00a87f;
+.loading_content h1 {
+    font-size: 100px !important;
+    color: blue !important;
 }
 
 }
