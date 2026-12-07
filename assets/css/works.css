@@ -84,14 +84,14 @@
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 20px;
+    /* gap: 20px; */
 }
 
 .works ul li {
     width: calc(90% / 4);
     margin-bottom: 1%;
     text-align: center;
-    border: 1px dotted #2e5aa7;
+    border: 2px solid #2e5aa7;
     box-sizing: border-box;
 }
 
@@ -104,8 +104,7 @@
 .works ul li span {
     display: block;
     padding: 15px 5px;
-    border-top: 1px dotted #2e5aa7;
-    color: #191919;
+    border: 2px solid #2e5aa7;
     font-size: 1rem;
 }
 
