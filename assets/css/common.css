@@ -326,7 +326,9 @@ header ul li:first-of-type {
 /* ここからabout */
 
 .me_area {
-  display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
 }
 
 .about .profile {
