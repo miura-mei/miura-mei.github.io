@@ -378,14 +378,14 @@ header ul li:first-of-type {
 
 .skill .box {
     padding: 0.5rem;
-    background-color: #fbf4f8;
+    background-color: #eccedc;
     box-shadow: 2px 2px 4px #edcedd;
     border-radius:6px;
 }
 
 .skill .box h3 {
     text-align: center;
-    color: #2e5aa7;
+    color: #4698c8;
     font-family: 'Figtree', sans-serif;
     font-weight: 600;
 }
