@@ -388,16 +388,16 @@ header ul li:first-of-type {
 
 .category-item:nth-child(1),
 .category-item:nth-child(4) {
-    background: #65a9d0;
+    background: #5fa6cf;
     color: #fff;
-    --item-color: #65a9d0;
+    --item-color: #5fa6cf;
 }
 
 .category-item:nth-child(2),
 .category-item:nth-child(3) {
-    background: #88bcb6;
+    background: #81beb7;
     color: #fff;
-    --item-color: #88bcb6;
+    --item-color: #81beb7;
 }
 
 .category-item:hover {
