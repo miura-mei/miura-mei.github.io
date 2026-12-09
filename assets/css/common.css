@@ -277,7 +277,6 @@ header ul li:first-of-type {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
-    width: 90%;
     max-width: 700px;
     margin: 0 auto;
 }
@@ -329,6 +328,7 @@ header ul li:first-of-type {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 15px;
+    max-width: 900px;
 }
 
 .about .profile {
@@ -381,6 +381,11 @@ header ul li:first-of-type {
     background-color: #eccedc;
     box-shadow: 2px 2px 4px #edcedd;
     border-radius:6px;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .skill .box h3 {
