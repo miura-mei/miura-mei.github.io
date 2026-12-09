@@ -99,8 +99,8 @@ header ul li {
 header ul li a {
   letter-spacing: 0.05em;
   font-size: 1.125rem;
-  font-family: "Manrope", sans-serif;
-  font-weight: 500;
+  font-family: 'Figtree', sans-serif;
+  font-weight: 600;
   font-style: normal;
   color: #fff;
 }
@@ -157,7 +157,7 @@ header ul li:first-of-type {
 .loading_content h1 {
     font-size: clamp(3rem, 8vw, 7rem);
     line-height: 1;
-    color: #00a87f;
+    color: #4698c8;
     font-family: 'Figtree', sans-serif;
     font-weight: 800;
     font-style: normal;
@@ -172,7 +172,7 @@ header ul li:first-of-type {
     font-weight: 800;
     font-style: normal;
     color: transparent;
-    -webkit-text-stroke: 2px #00a87f;
+    -webkit-text-stroke: 2px #4698c8;
     letter-spacing: 0.04em;
     margin-bottom: 5rem;
 }
@@ -195,7 +195,7 @@ header ul li:first-of-type {
 .progress_bar {
     width: 100%;
     height: 100%;
-    background: #2e5aa7;
+    background: #00a87f;
     transform: scaleX(0);
     transform-origin: left;
     animation: progress 2s ease forwards;
@@ -284,8 +284,8 @@ header ul li:first-of-type {
 
 .category-list a {
     color: #fff;
-    font-family: "Manrope", sans-serif;
-    font-weight: 800;
+    font-family: 'Figtree', sans-serif;
+    font-weight: 700;
     font-size: 1.75rem;
 }
 
@@ -383,7 +383,8 @@ header ul li:first-of-type {
 .skill .box h3 {
     text-align: center;
     color: #2e5aa7;
-    font-family: "Manrope", sans-serif;
+    font-family: 'Figtree', sans-serif;
+    font-weight: 600;
 }
 
 .skill .box .illust {
