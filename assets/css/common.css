@@ -100,7 +100,7 @@ header ul li {
 header ul li a {
   letter-spacing: 0.05em;
   font-size: 1.125rem;
-  font-family: "Comfortaa", sans-serif;
+  font-family: "Manrope", sans-serif;
   font-weight: 500;
   font-style: normal;
   color: #fff;
@@ -326,7 +326,7 @@ header ul li:first-of-type {
 .skill .box h3 {
     text-align: center;
     color: #2e5aa7;
-    font-family: "Fredoka", sans-serif;
+    font-family: "Manrope", sans-serif;
 }
 
 .skill .box .illust {
