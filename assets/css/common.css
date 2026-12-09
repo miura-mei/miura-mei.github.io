@@ -20,8 +20,7 @@ body {
   margin: 0;
   color: #1c1c1c;
   line-height: 1.8;
-  /* background-image: url(../images/background.jpg); */
-  background-color: #eadee9;
+  background-image: url(../images/background.jpg);
   font-family: 'Noto Sans JP', sans-serif;
   letter-spacing: 0.02em;
   font-feature-settings: "palt";
@@ -289,7 +288,6 @@ header ul li:first-of-type {
     font-family: "Manrope", sans-serif;
     font-weight: 800;
     font-size: 1.75rem;
-    letter-spacing: 0.1em;
 }
 
 .category-item {
