@@ -46,9 +46,9 @@ img {
   text-align: center;
   margin-bottom: 2rem;
   font-family: "Space Grotesk", sans-serif;
-  font-weight: 700;
+  font-weight: 800;
   font-style: normal;
-  color: #ed3101;
+  color: #edcedd;
 }
 
 .pc {
@@ -317,9 +317,9 @@ header ul li:first-of-type {
 }
 
 .skill .box {
-    padding: 1rem;
+    padding: 0.5rem;
     background-color: #fbf4f8;
-    box-shadow: 2px 2px 4px #dadada;
+    box-shadow: 2px 2px 4px #edcedd;
     border-radius:6px;
 }
 
@@ -370,8 +370,8 @@ header ul li:first-of-type {
 
 .category-list a {
     color: #fff;
-    font-family: "Fredoka", sans-serif;
-    font-weight: 700;
+    font-family: "Manrope", sans-serif;
+    font-weight: 800;
     font-size: 1.75rem;
     letter-spacing: 0.1em;
 }
