@@ -159,7 +159,7 @@ header ul li:first-of-type {
     font-size: clamp(3rem, 8vw, 7rem);
     line-height: 1;
     color: #88bcb6;
-    font-family: "Unbounded", sans-serif;
+    font-family: "Space Grotesk", sans-serif;
     font-weight: 700;
     /* font-family: "Titan One", sans-serif; */
     font-style: normal;
@@ -170,7 +170,7 @@ header ul li:first-of-type {
     font-size: clamp(2rem, 5vw, 5rem);
     padding-top: 1rem;
     line-height: 1;
-    font-family: 'Onest', sans-serif;
+    font-family: "Space Grotesk", sans-serif;
     font-weight: 400;
     font-style: normal;
     color: transparent;
