@@ -159,9 +159,9 @@ header ul li:first-of-type {
     font-size: clamp(3rem, 8vw, 7rem);
     line-height: 1;
     color: #88bcb6;
-    font-family: 'Onest', sans-serif;
+    font-family: "Unbounded", sans-serif;
+    font-weight: 700;
     /* font-family: "Titan One", sans-serif; */
-    font-weight: 400;
     font-style: normal;
     letter-spacing: 0.04em;
 }
