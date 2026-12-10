@@ -38,13 +38,20 @@ body::before {
     pointer-events: none;
 
     background:
-        radial-gradient(ellipse at center, #f8eff6 0 60%, transparent 62%) 5% 10% / 100px 75px no-repeat,
-        radial-gradient(ellipse at center, #ead8e8 0 60%, transparent 62%) 25% 35% / 140px 90px no-repeat,
-        radial-gradient(ellipse at center, #f7edf5 0 60%, transparent 62%) 70% 15% / 90px 120px no-repeat,
-        radial-gradient(ellipse at center, #ecddea 0 60%, transparent 62%) 90% 45% / 130px 80px no-repeat,
-        radial-gradient(ellipse at center, #f8eff6 0 60%, transparent 62%) 15% 75% / 120px 90px no-repeat,
-        radial-gradient(ellipse at center, #ead8e8 0 60%, transparent 62%) 55% 85% / 100px 130px no-repeat,
-        radial-gradient(ellipse at center, #f7edf5 0 60%, transparent 62%) 85% 90% / 150px 100px no-repeat;
+        radial-gradient(ellipse 45% 55% at 10% 15%,
+            #f8edf5 0 70%, transparent 71%),
+
+        radial-gradient(ellipse 40% 50% at 85% 10%,
+            #ecddea 0 70%, transparent 71%),
+
+        radial-gradient(ellipse 55% 45% at 45% 55%,
+            #f6eaf3 0 70%, transparent 71%),
+
+        radial-gradient(ellipse 45% 60% at 95% 75%,
+            #f9f0f6 0 70%, transparent 71%),
+
+        radial-gradient(ellipse 50% 40% at 15% 90%,
+            #eedfeb 0 70%, transparent 71%);
 }
 
 body a {
