@@ -328,8 +328,8 @@ header ul li:first-of-type {
 /* ここからabout */
 
 .about_wrap {
-  background-color: #ccdcee;
-  border-radius: 100px 100px 0 0;
+  background-image: url(../images/background.jpg);
+  background-repeat: repeat;
 }
 
 .me_area {
