@@ -17,13 +17,44 @@ dt {
 }
 
 body {
-  margin: 0;
-  color: #1c1c1c;
-  line-height: 1.8;
-  background-image: url(../images/background.jpg);
-  font-family: 'Noto Sans JP', sans-serif;
-  letter-spacing: 0.02em;
-  font-feature-settings: "palt";
+    margin: 0;
+    color: #1c1c1c;
+    line-height: 1.8;
+    background-color: #f1e4f0;
+    background-image: url(../images/background.jpg);
+    background-repeat: repeat;
+    font-family: 'Noto Sans JP', sans-serif;
+    letter-spacing: 0.02em;
+    font-feature-settings: "palt";
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -10%;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 25%,
+            rgba(70, 152, 200, 0.3),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 80% 30%,
+            rgba(150, 210, 230, 0.35),
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 45% 85%,
+            rgba(180, 220, 230, 0.3),
+            transparent 50%
+        );
+
+    filter: blur(65px);
 }
 
 body a {
