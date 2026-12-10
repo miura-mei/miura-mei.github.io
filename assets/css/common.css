@@ -33,28 +33,38 @@ body {
 body::before {
     content: "";
     position: fixed;
-    inset: -10%;
+    inset: 0;
     z-index: -1;
     pointer-events: none;
 
-    background:
+    background-image:
         radial-gradient(
-            ellipse at 15% 25%,
-            rgba(70, 152, 200, 0.3),
-            transparent 45%
+            ellipse at 15% 20%,
+            rgba(255, 255, 255, 0.9) 0%,
+            transparent 35%
         ),
         radial-gradient(
-            ellipse at 80% 30%,
-            rgba(150, 210, 230, 0.35),
-            transparent 50%
+            ellipse at 80% 25%,
+            rgba(120, 190, 220, 0.7) 0%,
+            transparent 38%
         ),
         radial-gradient(
-            ellipse at 45% 85%,
-            rgba(180, 220, 230, 0.3),
-            transparent 50%
+            ellipse at 30% 75%,
+            rgba(160, 210, 230, 0.8) 0%,
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 90% 85%,
+            rgba(255, 255, 255, 0.9) 0%,
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 55% 45%,
+            rgba(200, 230, 240, 0.7) 0%,
+            transparent 40%
         );
 
-    filter: blur(65px);
+    filter: blur(35px);
 }
 
 body a {
