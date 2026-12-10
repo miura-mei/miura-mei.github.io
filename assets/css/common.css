@@ -326,7 +326,7 @@ header ul li:first-of-type {
 
 .me_area {
     display: grid;
-    grid-template-columns: 7fr 3fr;
+    grid-template-columns: 6fr 4fr;
     gap: 25px;
     max-width: 1000px;
     margin: 0 auto;
