@@ -327,13 +327,17 @@ header ul li:first-of-type {
 
 /* ここからabout */
 
+.about_wrap {
+  background-color: #ccdcee;
+  border-radius: 9999px 9999px 0 0;
+}
+
 .me_area {
     display: grid;
     grid-template-columns: 6fr 4fr;
     gap: 25px;
     max-width: 1000px;
     margin: 0 auto;
-    background-color: #f3f3f3;
 }
 
 .about .profile {
