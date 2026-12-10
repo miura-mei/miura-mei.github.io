@@ -26,32 +26,6 @@ body {
     font-family: 'Noto Sans JP', sans-serif;
     letter-spacing: 0.02em;
     font-feature-settings: "palt";
-    position: relative;
-    isolation: isolate;
-}
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-
-    background:
-        radial-gradient(ellipse 45% 55% at 10% 15%,
-            #f8edf5 0 70%, transparent 71%),
-
-        radial-gradient(ellipse 40% 50% at 85% 10%,
-            #ecddea 0 70%, transparent 71%),
-
-        radial-gradient(ellipse 55% 45% at 45% 55%,
-            #f6eaf3 0 70%, transparent 71%),
-
-        radial-gradient(ellipse 45% 60% at 95% 75%,
-            #f9f0f6 0 70%, transparent 71%),
-
-        radial-gradient(ellipse 50% 40% at 15% 90%,
-            #eedfeb 0 70%, transparent 71%);
 }
 
 body a {
