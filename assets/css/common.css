@@ -50,7 +50,6 @@ img {
   font-weight: 800;
   font-style: normal;
   color: #2e5aa7;
-  font-style: italic;
 }
 
 .pc {
@@ -333,6 +332,7 @@ header ul li:first-of-type {
     gap: 25px;
     max-width: 1000px;
     margin: 0 auto;
+    background-color: #f3f3f3;
 }
 
 .about .profile {
