@@ -294,7 +294,7 @@ header ul li:first-of-type {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: clamp(120px, 20vw, 240px);
+    min-height: clamp(120px, 20vw, 200px);
     text-decoration: none;
     transition: background-color 0.3s ease, color 0.3s ease;
     box-sizing: border-box;
