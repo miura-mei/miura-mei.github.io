@@ -308,9 +308,9 @@ header ul li:first-of-type {
 
 .category-item:nth-child(2),
 .category-item:nth-child(3) {
-    background: #88bcb6;
+    background: #b4cde7;
     color: #fff;
-    --item-color: #88bcb6;
+    --item-color: #b4cde7;
 }
 
 .category-item:hover {
