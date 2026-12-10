@@ -308,37 +308,9 @@ header ul li:first-of-type {
 
 .category-item:nth-child(2),
 .category-item:nth-child(3) {
-    /* background: #b4cde7; */
+    background: #b4cde7;
     color: #fff;
     --item-color: #b4cde7;
-}
-
-.category-item:nth-child(2),
-.category-item:nth-child(3) ::before {
-    content: "";
-    position: fixed;
-    inset: -10%;
-    z-index: -1;
-    pointer-events: none;
-
-    background:
-        radial-gradient(
-            ellipse at 20% 25%,
-            rgba(70, 152, 200, 0.25),
-            transparent 40%
-        ),
-        radial-gradient(
-            ellipse at 75% 30%,
-            rgba(160, 220, 235, 0.4),
-            transparent 45%
-        ),
-        radial-gradient(
-            ellipse at 45% 80%,
-            rgba(130, 205, 215, 0.25),
-            transparent 45%
-        );
-
-    filter: blur(60px);
 }
 
 .category-item:hover {
