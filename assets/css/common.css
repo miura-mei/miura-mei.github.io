@@ -374,6 +374,7 @@ header ul li:first-of-type {
         0 10%,
         2% 5%
     );
+    padding-block: 5rem;
 }
 
 .me_area {
@@ -396,6 +397,7 @@ header ul li:first-of-type {
 
 .about .profile .text {
     text-align: left;
+    letter-spacing: 0.07em;
 }
 
 .about .profile .text p {
@@ -439,7 +441,7 @@ header ul li:first-of-type {
 
 .skill .box h3 {
     text-align: center;
-    color: #eccedc;
+    color: #fff;
     font-family: 'Figtree', sans-serif;
     font-weight: 600;
 }
