@@ -299,7 +299,7 @@ header ul li:first-of-type {
     transition: background-color 0.3s ease, color 0.3s ease;
     box-sizing: border-box;
     border: 2px solid transparent;
-    border-radius: 10px;
+    border-radius: 100px;
 }
 
 .category-item:nth-child(1),
@@ -318,7 +318,7 @@ header ul li:first-of-type {
 
 .category-item:hover {
     background: #fff;
-    color: var(--item-color);
+    color: #2e5aa7;
     border: 2px solid var(--item-color);
     background: rgba(255, 255, 255, 0.5);
 }
