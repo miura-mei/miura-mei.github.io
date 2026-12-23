@@ -20,7 +20,7 @@
   font-family: "Space Grotesk", sans-serif;
   font-weight: 700;
   font-style: normal;
-  color: #4a98c9;
+  color: #2e5aa7;
 }
 
 .works .tool {
@@ -36,7 +36,7 @@
   text-align: center;
   margin: 0 auto 1rem;
   color: #fff;
-  background-color: #00a87f;
+  background-color: #2e5aa7;
   border-radius: 50px;
   padding: 0.25em 1.5em;
   letter-spacing: 0.1em;
@@ -59,7 +59,7 @@
 .works .explanation p {
   font-size: 1rem;
   padding-inline: 1em;
-  color: #00a87f;
+  color: #88b4db
   margin-bottom: 1rem;
 } 
 
@@ -121,7 +121,7 @@
     padding-bottom: 1rem;
     font-size: 1rem;
     font-weight: 600;
-    color: #00a87f;
+    color: #88b4db;
 }
 
 
