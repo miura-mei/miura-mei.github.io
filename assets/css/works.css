@@ -79,8 +79,8 @@
     grid-template-columns: repeat(4, 1fr);
     max-width: 70%;
     margin: 0 auto;
-    border-top: 2px dotted #2e5aa7;
-    border-left: 2px dotted #2e5aa7;
+    border-top: 2px dotted #88b4db;
+    border-left: 2px dotted #88b4db;
 }
 
 /* LPだけ3列 */
@@ -94,8 +94,8 @@
     margin: 0;
     text-align: center;
     box-sizing: border-box;
-    border-right: 2px dotted #2e5aa7;
-    border-bottom: 2px dotted #2e5aa7;
+    border-right: 2px dotted #88b4db;
+    border-bottom: 2px dotted #88b4db;
 }
 
 /* リンク */
@@ -121,7 +121,7 @@
     padding-bottom: 1rem;
     font-size: 1rem;
     font-weight: 600;
-    color: #88b4db;
+    color: #2e5aa7;
 }
 
 
