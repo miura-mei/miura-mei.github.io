@@ -321,7 +321,7 @@ header ul li:first-of-type {
     color: #2e5aa7;
     border: 2px solid var(--item-color);
     background: rgba(255, 255, 255, 0.5);
-    filter: drop-shadow(0 0 10px rgb(240 205 230 / 0.25));
+    filter: drop-shadow(0 0 5px rgba(219, 182, 209, 0.5));
 }
 
 /* ここまでworks */
