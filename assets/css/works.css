@@ -96,6 +96,7 @@
     box-sizing: border-box;
     border-right: 2px dotted #88b4db;
     border-bottom: 2px dotted #88b4db;
+    background: rgba(255, 255, 255, 0.5);
 }
 
 /* リンク */
