@@ -524,16 +524,6 @@ footer .copy small{
   .sp {
     display: block;
   }
-
-  /* ファーストビュー */
-
-  .fv h1 {
-    font-size: 2rem;
-  }
-
-  .fv .name {
-    font-size: 1.5rem;
-  }
   
 }
 
