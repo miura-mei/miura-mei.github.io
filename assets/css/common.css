@@ -412,12 +412,12 @@ header ul li:first-of-type {
 /* ここからスキル */
 
 .skill {
+    width: 100%;
     min-width: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
     gap: 8px;
-    margin: 0 auto 3rem;
-    align-content: center;
+    align-content: start;
 }
 
 .skill .box {
@@ -441,18 +441,6 @@ header ul li:first-of-type {
     font-weight: 500;
     color: #2e5aa7;
     font-size: 0.9375rem;
-}
-
-.skill .box .illust {
-    margin-bottom: 1rem;
-    text-align: center;
-    width: 30%;
-    margin: 0 auto;
-}
-
-.skill .box .illust img{
-    width: 100%;
-    height: auto;
 }
 
 .skill .box p {
@@ -601,17 +589,6 @@ footer .copy small{
 
     .about .profile .photo img {
     width: 80%;
-  }
-
-  /* スキル */
-
-  .skill .box {
-    margin-bottom: 5%;
-    width: 30%;
-  }
-
-  .skill .box:first-of-type {
-    margin-left: -1%;
   }
 
 
