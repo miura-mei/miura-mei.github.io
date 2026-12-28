@@ -351,14 +351,14 @@ header ul li:first-of-type {
     border: 2px solid var(--item-color);
 }
 
-.category-item:nth-child(1),
+.category-item:nth-child(1):hover,
 .category-item:nth-child(3):hover {
     background: #ffd053;
     color: #fff;
     border: 2px solid var(--item-color);
 }
 
-.category-item:nth-child(2),
+.category-item:nth-child(2):hover,
 .category-item:nth-child(4):hover {
     background: #b4cde7;
     color: #2e5aa7;
