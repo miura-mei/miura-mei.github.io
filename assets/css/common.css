@@ -510,16 +510,17 @@ header ul li:first-of-type {
 
 .illust {
     position: absolute;
-    width: 100px;
     height: auto;
 }
 
 .illust01 {
+    width: 30%;
     top: 10%;
     left: 2%;
 }
 
 .illust02 {
+    width: 30%;
     bottom: 10%;
     right: 3%;
 }
