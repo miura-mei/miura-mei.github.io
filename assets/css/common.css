@@ -516,12 +516,12 @@ header ul li:first-of-type {
 
 .illust01 {
     top: 10%;
-    left: 5%;
+    left: 2%;
 }
 
 .illust02 {
-    top: 30%;
-    right: 8%;
+    bottom: 10%;
+    right: 3%;
 }
 
 /* ここまでイラスト */
