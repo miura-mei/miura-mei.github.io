@@ -264,6 +264,7 @@ header ul li:first-of-type {
 
 
 .fv {
+  position: relative;
   background-image: url(../images/mv.png);
   background-repeat: no-repeat;
   background-position: right top;
@@ -272,24 +273,22 @@ header ul li:first-of-type {
 }
 
 .fv h1 {
+    position: absolute;
+    left: 50px;
     font-size: clamp(5rem, 13vw, 15rem);
     line-height: 1;
     color: #2e5aa7;
     font-family: "Fugaz One", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    text-align: left;
     margin-bottom: 2rem;
 }
 
 .fv .name {
+    position: absolute;
+    left: 50px;
     font-size: clamp(2rem, 6vw, 7rem);
     padding-top: 1rem;
     line-height: 1;
     font-family: "Fugaz One", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    text-align: left;
     color: transparent;
     -webkit-text-stroke: 2px #2e5aa7;
     letter-spacing: 0.02em;
@@ -587,22 +586,6 @@ footer .copy small{
     font-size: 0.75rem;
   }
 
-  /* ファーストビュー */
-
-  .fv {
-    background-image: url(../images/fv2sp.png);
-  }
-
-  .fv h1 {
-    height: 9vh;
-    top: 45%;
-    font-size: 4.5rem;
-  }
-
-  .fv .name {
-    top: 58%;
-    font-size: 2.5rem;
-  }
 
   /* アバウト */
 
