@@ -121,8 +121,9 @@
     padding-bottom: 1rem;
     font-size: 1rem;
     font-weight: 600;
+    color: #fff;
     background-color: #2e5aa7;
-    border-radius: 20px;
+    border-radius: 0 0 20px 20px;
 }
 
 
