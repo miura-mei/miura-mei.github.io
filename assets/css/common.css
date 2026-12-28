@@ -363,7 +363,7 @@ header ul li:first-of-type {
         0 10%,
         2% 5%
     );
-    padding-block: 5rem;
+    padding: 5rem 3rem;
 }
 
 .me_area {
