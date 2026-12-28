@@ -408,6 +408,7 @@ header ul li:first-of-type {
         2% 5%
     );
     padding: 5rem 3rem;
+    margin-bottom: 5rem;
 }
 
 .about_wrap h2 span {
