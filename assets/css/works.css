@@ -95,6 +95,7 @@
     box-sizing: border-box;
     background-color: #fff;
     border: 2px #2e5aa7 solid;
+    border-radius: 20px 20px 0 0;
 }
 
 /* リンク */
@@ -116,7 +117,7 @@
 /* 説明文 */
 .works ul li span {
     display: block;
-    padding-inline: 1em;
+    padding-block: 1em;
     font-size: 1rem;
     font-weight: 600;
     color: #fff;
