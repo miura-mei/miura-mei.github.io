@@ -94,7 +94,7 @@
     text-align: center;
     box-sizing: border-box;
     background-color: #fff;
-    border: 1px #2e5aa7 solid;
+    border: 2px #2e5aa7 solid;
 }
 
 /* リンク */
@@ -106,7 +106,7 @@
 /* 画像 */
 .works ul li img {
     display: block;
-    width: calc(100% - 20px);
+    width: calc(100% - 30px);
     height: auto;
     margin: 15px auto;
     object-fit: contain;
@@ -122,15 +122,6 @@
     color: #fff;
     background-color: #2e5aa7;
 }
-
-
-/*---------- pgm ----------*/
-
-/* .works .lp ul li {
-  width: calc(80% / 3);
-} */
-
-/*---------- sns ----------*/
 
 .works .sns {
   margin: 0 auto;
