@@ -296,7 +296,7 @@ header ul li:first-of-type {
 .category-item:nth-child(3) {
     background: #88b4db;
     color: #fff;
-    --item-color: #88b4db;
+    --item-color: #76abdb;
 }
 
 .category-item:nth-child(2),
