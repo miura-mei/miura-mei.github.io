@@ -371,6 +371,7 @@ header ul li:first-of-type {
 }
 
 .about_block {
+  max-width: 85%;
   background-image: url(../images/background_2.jpg);
   background-repeat: repeat;
       clip-path: polygon(
