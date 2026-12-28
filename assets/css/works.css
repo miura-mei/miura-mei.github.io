@@ -76,6 +76,7 @@
 /* 共通 */
 .works ul {
     display: grid;
+    gap: 10px;
     grid-template-columns: repeat(4, 1fr);
     max-width: 70%;
     margin: 0 auto;
@@ -120,7 +121,8 @@
     padding-bottom: 1rem;
     font-size: 1rem;
     font-weight: 600;
-    color: #2e5aa7;
+    background-color: #2e5aa7;
+    border-radius: 20px;
 }
 
 
