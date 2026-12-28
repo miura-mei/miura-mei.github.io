@@ -79,8 +79,6 @@
     grid-template-columns: repeat(4, 1fr);
     max-width: 70%;
     margin: 0 auto;
-    border-top: 2px dotted #88b4db;
-    border-left: 2px dotted #88b4db;
 }
 
 /* LPだけ3列 */
@@ -94,9 +92,7 @@
     margin: 0;
     text-align: center;
     box-sizing: border-box;
-    border-right: 2px dotted #88b4db;
-    border-bottom: 2px dotted #88b4db;
-    background: rgba(255, 255, 255, 0.25);
+    background-color: #fff;
 }
 
 /* リンク */
