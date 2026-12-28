@@ -367,6 +367,11 @@ header ul li:first-of-type {
     padding: 5rem 3rem;
 }
 
+.about_wrap h2 span {
+  display: block;
+  font-size: clamp(1rem, 3vw, 2.5rem);
+}
+
 .me_area {
     display: grid;
     grid-template-columns: 6fr 4fr;
@@ -389,14 +394,13 @@ header ul li:first-of-type {
 .about .profile .text {
     text-align: left;
     letter-spacing: 0.07em;
-    margin-bottom: 0.7em;
 }
 
 .about .profile .text p {
-    width: 90%;
     max-width: 700px;
     margin: 0 auto;
     box-sizing: border-box;
+    margin-bottom: 0.7em;
 }
 
 .about .profile .text p:last-child {
@@ -410,10 +414,10 @@ header ul li:first-of-type {
 .skill {
     min-width: 0;
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 10px;
     margin: 0 auto 3rem;
-    align-content: center
+    align-content: center;
 }
 
 .skill .box {
