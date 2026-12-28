@@ -414,8 +414,8 @@ header ul li:first-of-type {
 .skill {
     min-width: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+    gap: 8px;
     margin: 0 auto 3rem;
     align-content: center;
 }
@@ -500,12 +500,6 @@ footer .copy small{
 
   .fv .name {
     font-size: 1.5rem;
-  }
-
-  /* スキル */
-
-  .skill .box {
-    width: calc(100% / 3);
   }
   
 }
@@ -610,12 +604,6 @@ footer .copy small{
   }
 
   /* スキル */
-
-  .skill {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
 
   .skill .box {
     margin-bottom: 5%;
