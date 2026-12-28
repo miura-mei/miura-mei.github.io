@@ -421,7 +421,6 @@ header ul li:first-of-type {
     aspect-ratio: 1 / 1;
     border: 1px #2e5aa7 solid;
     display: flex;
-    color: #2e5aa7;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -434,7 +433,8 @@ header ul li:first-of-type {
     text-align: center;
     color: #fff;
     font-family: 'Figtree', sans-serif;
-    font-weight: 600;
+    font-weight: 500;
+    color: #2e5aa7;
 }
 
 .skill .box .illust {
