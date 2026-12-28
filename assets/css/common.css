@@ -278,7 +278,7 @@ header ul li:first-of-type {
 }
 
 .fv h1 {
-  font-size: clamp(5rem, 13vw, 15rem);
+  font-size: clamp(5rem, 13vw, 13rem);
   line-height: 1;
   color: #2e5aa7;
   font-family: "Fugaz One", sans-serif;
