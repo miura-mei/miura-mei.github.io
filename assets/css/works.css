@@ -78,7 +78,7 @@
     display: grid;
     gap: 10px;
     grid-template-columns: repeat(4, 1fr);
-    max-width: 70%;
+    max-width: 85%;
     margin: 0 auto;
 }
 
@@ -107,7 +107,7 @@
 /* 画像 */
 .works ul li img {
     display: block;
-    width: calc(100% - 30px);
+    width: 100%;
     height: auto;
     margin: 15px auto;
     object-fit: contain;
