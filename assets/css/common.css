@@ -340,6 +340,7 @@ header ul li:first-of-type {
     background: #fff;
     color: #2e5aa7;
     --item-color: #2e5aa7;
+    border: 2px solid var(--item-color);
 }
 
 .category-item:nth-child(2),
@@ -347,6 +348,7 @@ header ul li:first-of-type {
     background: #b4cde7;
     color: #fff;
     --item-color: #2e5aa7;
+    border: 2px solid var(--item-color);
 }
 
 .category-item:hover {
