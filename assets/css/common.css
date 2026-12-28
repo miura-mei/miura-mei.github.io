@@ -224,7 +224,7 @@ header ul li:first-of-type {
   flex-direction: column;
   align-items: center;
   gap: 3px;
-  margin-bottom: 2rem;
+  margin-bottom: 4rem;
 }
 
 .scroll span {
