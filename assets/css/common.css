@@ -419,6 +419,7 @@ header ul li:first-of-type {
     aspect-ratio: 1 / 1;
     border: 1px #2e5aa7 solid;
     display: flex;
+    color: #2e5aa7;
     flex-direction: column;
     justify-content: center;
     align-items: center;
