@@ -337,8 +337,8 @@ header ul li:first-of-type {
 
 .category-item:nth-child(1),
 .category-item:nth-child(3) {
-    background: #88b4db;
-    color: #fff;
+    background: #fff;
+    color: #2e5aa7;
     --item-color: #2e5aa7;
 }
 
@@ -350,7 +350,7 @@ header ul li:first-of-type {
 }
 
 .category-item:hover {
-    background: #fff;
+    background: #ffd053;
     color: #2e5aa7;
     border: 2px solid var(--item-color);
 }
