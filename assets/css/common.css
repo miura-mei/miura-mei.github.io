@@ -272,27 +272,27 @@ header ul li:first-of-type {
   padding-block: 12rem 10rem;
 }
 
+.fv-inner {
+  position: relative;
+  margin-left: clamp(20px, 5vw, 100px);
+}
+
 .fv h1 {
-    position: absolute;
-    left: 50px;
-    font-size: clamp(5rem, 13vw, 15rem);
-    line-height: 1;
-    color: #2e5aa7;
-    font-family: "Fugaz One", sans-serif;
-    margin-bottom: 2rem;
+  font-size: clamp(5rem, 13vw, 15rem);
+  line-height: 1;
+  color: #2e5aa7;
+  font-family: "Fugaz One", sans-serif;
+  margin: 0;
 }
 
 .fv .name {
-    position: absolute;
-    left: 50px;
-    font-size: clamp(2rem, 6vw, 7rem);
-    padding-top: 1rem;
-    line-height: 1;
-    font-family: "Fugaz One", sans-serif;
-    color: transparent;
-    -webkit-text-stroke: 2px #2e5aa7;
-    letter-spacing: 0.02em;
-    margin-bottom: 5rem;
+  font-size: clamp(2rem, 6vw, 7rem);
+  line-height: 1;
+  font-family: "Fugaz One", sans-serif;
+  color: transparent;
+  -webkit-text-stroke: 2px #2e5aa7;
+  letter-spacing: 0.02em;
+  margin: 1rem 0 0 -2rem;
 }
 
 
