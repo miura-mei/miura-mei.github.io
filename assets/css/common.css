@@ -350,14 +350,14 @@ header ul li:first-of-type {
 
 .category-item:nth-child(1):hover,
 .category-item:nth-child(3):hover {
-    background: #ffd053;
+    background: #b4cde7;
     color: #fff;
     border: 2px solid #2e5aa7;
 }
 
 .category-item:nth-child(2):hover,
 .category-item:nth-child(4):hover {
-    background: #ffd053;
+    background: #fff;
     color: #2e5aa7;
     border: 2px solid #2e5aa7;
 }
