@@ -368,6 +368,7 @@ header ul li:first-of-type {
 /* ここからabout */
 
 .about_wrap {
+  position: relative;
   background-image: url(../images/background_2.jpg);
   background-repeat: repeat;
       clip-path: polygon(
@@ -504,7 +505,26 @@ header ul li:first-of-type {
 
 /* ここまでスキル */
 
+/* ここからイラスト */
 
+
+.illust {
+    position: absolute;
+    width: 100px;
+    height: auto;
+}
+
+.illust01 {
+    top: 10%;
+    left: 5%;
+}
+
+.illust02 {
+    top: 30%;
+    right: 8%;
+}
+
+/* ここまでイラスト */
 
 
 /* ここからfooter */
