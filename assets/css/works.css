@@ -93,6 +93,8 @@
     text-align: center;
     box-sizing: border-box;
     background-color: #fff;
+    border: 2px #2e5aa7 solid;
+    border-radius: 20px;
 }
 
 /* リンク */
