@@ -368,6 +368,9 @@ header ul li:first-of-type {
 
 .about_wrap {
   position: relative;
+}
+
+.about_block {
   background-image: url(../images/background_2.jpg);
   background-repeat: repeat;
       clip-path: polygon(
@@ -418,7 +421,7 @@ header ul li:first-of-type {
     margin-bottom: 5rem;
 }
 
-.about_wrap h2 span {
+.about_block h2 span {
   display: block;
   font-size: clamp(1rem, 3vw, 2.5rem);
 }
