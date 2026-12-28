@@ -468,7 +468,7 @@ header ul li:first-of-type {
 
 .skill .box {
     padding: 0.5rem;
-    background: #ffd053;
+    background: #fff;
     aspect-ratio: 1 / 1;
     border: 2px #2e5aa7 solid;
     display: flex;
