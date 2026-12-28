@@ -76,7 +76,7 @@
 /* 共通 */
 .works ul {
     display: grid;
-    gap: 20px;
+    gap: 30px;
     grid-template-columns: repeat(4, 1fr);
     max-width: 85%;
     margin: 0 auto;
@@ -172,7 +172,6 @@
 .works ul li img:hover {
   opacity: 0.8;
   filter: brightness(100%);
-  transform: scale(1.05);
 }
 
 /*---------------- 作品リスト ----------------*/
