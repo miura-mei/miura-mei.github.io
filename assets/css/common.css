@@ -224,8 +224,9 @@ header ul li:first-of-type {
 .fv {
   background-image: url(../images/mv.png);
   background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% auto;
   padding-block: 5rem;
-  background-size: contain;
 }
 
 .fv h1 {
