@@ -94,8 +94,7 @@
     text-align: center;
     box-sizing: border-box;
     background-color: #fff;
-    border: 2px #2e5aa7 solid;
-    border-radius: 20px;
+    border: 1px #2e5aa7 solid;
 }
 
 /* リンク */
@@ -107,11 +106,10 @@
 /* 画像 */
 .works ul li img {
     display: block;
-    width: 100%;
+    width: calc(100% - 20px);
     height: auto;
     margin: 15px auto;
     object-fit: contain;
-    transition: transform .4s ease;
     box-shadow: none;
 }
 
@@ -123,7 +121,6 @@
     font-weight: 600;
     color: #fff;
     background-color: #2e5aa7;
-    border-radius: 0 0 20px 20px;
 }
 
 
