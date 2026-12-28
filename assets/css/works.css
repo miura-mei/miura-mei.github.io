@@ -116,7 +116,7 @@
 /* 説明文 */
 .works ul li span {
     display: block;
-    padding-bottom: 1rem;
+    padding-inline: 1em;
     font-size: 1rem;
     font-weight: 600;
     color: #fff;
