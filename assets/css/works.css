@@ -76,7 +76,7 @@
 /* 共通 */
 .works ul {
     display: grid;
-    gap: 10px;
+    gap: 20px;
     grid-template-columns: repeat(4, 1fr);
     max-width: 85%;
     margin: 0 auto;
